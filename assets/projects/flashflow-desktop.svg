@@ -34,30 +34,36 @@
   <g>
     <text x="44" y="50" fill="#F5B971" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">03 // DISTRIBUTED INVENTORY</text>
     <text x="42" y="114" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-1">FlashFlow</text>
-    <text x="44" y="150" fill="#B8C2CC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Inventory reservation under flash-sale contention</text>
-    <text x="44" y="175" fill="#B8C2CC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">with atomic Redis stock control and k6 load tests.</text>
+    <text x="44" y="150" fill="#B8C2CC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Four Node.js microservices with atomic Redis</text>
+    <text x="44" y="175" fill="#B8C2CC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">DECRBY/INCRBY inventory, K8s HPAs, and k6 tests.</text>
 
     <!-- Stack Chips -->
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600">
-      <rect x="44" y="206" width="102" height="25" rx="5" fill="#181D24" stroke="#3F3930"/>
-      <text x="95" y="222" text-anchor="middle" fill="#F5B971">API Gateway</text>
+      <rect x="44" y="206" width="76" height="25" rx="5" fill="#181D24" stroke="#3F3930"/>
+      <text x="82" y="222" text-anchor="middle" fill="#F5B971">Node.js</text>
 
-      <rect x="154" y="206" width="66" height="25" rx="5" fill="#181D24" stroke="#4F3D29"/>
-      <text x="187" y="222" text-anchor="middle" fill="#F8CA8E">Redis</text>
+      <rect x="128" y="206" width="66" height="25" rx="5" fill="#181D24" stroke="#4F3D29"/>
+      <text x="161" y="222" text-anchor="middle" fill="#F8CA8E">Redis</text>
 
-      <rect x="228" y="206" width="84" height="25" rx="5" fill="#181D24" stroke="#32414A"/>
-      <text x="270" y="222" text-anchor="middle" fill="#8BEFD2">MongoDB</text>
+      <rect x="202" y="206" width="104" height="25" rx="5" fill="#181D24" stroke="#32414A"/>
+      <text x="254" y="222" text-anchor="middle" fill="#8EDBFF">Kubernetes</text>
 
-      <rect x="320" y="206" width="102" height="25" rx="5" fill="#181D24" stroke="#32414A"/>
-      <text x="371" y="222" text-anchor="middle" fill="#8EDBFF">Kubernetes</text>
+      <rect x="314" y="206" width="72" height="25" rx="5" fill="#181D24" stroke="#32414A"/>
+      <text x="350" y="222" text-anchor="middle" fill="#8BEFD2">NGINX</text>
+
+      <rect x="394" y="206" width="56" height="25" rx="5" fill="#181D24" stroke="#32414A"/>
+      <text x="422" y="222" text-anchor="middle" fill="#8BEFD2">HPAs</text>
 
       <rect x="44" y="240" width="52" height="25" rx="5" fill="#181D24" stroke="#3F3930"/>
       <text x="70" y="256" text-anchor="middle" fill="#F5B971">k6</text>
 
-      <rect x="104" y="240" width="160" height="25" rx="5" fill="#181D24" stroke="#2D3842"/>
-      <text x="184" y="256" text-anchor="middle" fill="#B5C2CE">Auth · Stock · Order</text>
+      <rect x="104" y="240" width="82" height="25" rx="5" fill="#181D24" stroke="#2D3842"/>
+      <text x="145" y="256" text-anchor="middle" fill="#B5C2CE">MongoDB</text>
 
-      <text x="280" y="256" fill="#788591" font-size="10.5" letter-spacing="0.8">VIEW REPOSITORY ↗</text>
+      <rect x="194" y="240" width="72" height="25" rx="5" fill="#181D24" stroke="#2D3842"/>
+      <text x="230" y="256" text-anchor="middle" fill="#B5C2CE">Docker</text>
+
+      <text x="282" y="256" fill="#788591" font-size="10.5" letter-spacing="0.8">VIEW REPOSITORY ↗</text>
     </g>
   </g>
 
@@ -65,11 +71,11 @@
   <g>
     <!-- Top K8s Pod Cluster Strip -->
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="700">
-      <rect x="974" y="26" width="194" height="28" rx="6" fill="#121820" stroke="#2A3847"/>
-      <circle cx="990" cy="40" r="3" fill="#5CECC4"/>
-      <circle cx="1002" cy="40" r="3" fill="#5CECC4"/>
-      <circle cx="1014" cy="40" r="3" fill="#5CC8FF"/>
-      <text x="1028" y="43" fill="#9BB3C7" letter-spacing="0.8">K8S MANIFESTS · k6</text>
+      <rect x="946" y="26" width="222" height="28" rx="6" fill="#121820" stroke="#2A3847"/>
+      <circle cx="962" cy="40" r="3" fill="#5CECC4"/>
+      <circle cx="974" cy="40" r="3" fill="#5CECC4"/>
+      <circle cx="986" cy="40" r="3" fill="#5CC8FF"/>
+      <text x="1000" y="43" fill="#9BB3C7" letter-spacing="0.7">K8S · NGINX · HPA · k6</text>
     </g>
 
     <!-- Incoming Burst Lanes -->
@@ -85,7 +91,7 @@
     <rect x="660" y="88" width="96" height="112" rx="10" fill="#131922" stroke="#F5B971" stroke-opacity="0.7" stroke-width="1.5"/>
     <text x="708" y="128" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700">GATEWAY</text>
     <line x1="678" y1="142" x2="738" y2="142" stroke="#2D3642" stroke-width="1"/>
-    <text x="708" y="160" text-anchor="middle" fill="#F5B971" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">AUTH</text>
+    <text x="708" y="160" text-anchor="middle" fill="#F5B971" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">JWT AUTH</text>
     <text x="708" y="176" text-anchor="middle" fill="#8FA2B2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5">ROUTING</text>
 
     <!-- Gateway to Redis Atomic Chamber -->
@@ -112,7 +118,7 @@
         <rect x="934" y="140" width="18" height="22" rx="3" fill="#222C36" stroke="#3B4754"/>
       </g>
 
-      <text x="888" y="186" text-anchor="middle" fill="#8FA2B2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">DECR · NO OVERSELL</text>
+      <text x="888" y="186" text-anchor="middle" fill="#8FA2B2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">DECRBY · INCRBY</text>
     </g>
 
     <!-- Accepted Path -> Order Service -> MongoDB -->

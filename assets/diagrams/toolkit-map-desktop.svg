@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="tk-title tk-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 415" role="img" aria-labelledby="tk-title tk-desc">
   <title id="tk-title">Engineering Toolkit — Architectural Stack Map</title>
-  <desc id="tk-desc">Visual technology stack map organized into Languages, Backend, Databases and Caching, Frontend, Mobile, Infrastructure and DevOps, and AI and Developer Tooling.</desc>
+  <desc id="tk-desc">Visual technology stack map organized into Languages (Java, Python, TypeScript, JavaScript, Go, C++, SQL), Backend and Real-Time, Databases and Caching, Frontend, Mobile (React Native, Flutter), Infrastructure and DevOps (Docker, Kubernetes, AWS, Nginx, GitHub Actions, k6), and AI and Developer Tooling.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#070B10"/>
@@ -10,162 +10,189 @@
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" fill="none" stroke="#8EB7CE" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip"><rect width="1200" height="390" rx="18"/></clipPath>
+    <clipPath id="clip"><rect width="1200" height="415" rx="18"/></clipPath>
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect width="1200" height="390" fill="url(#bg)"/>
-    <rect width="1200" height="390" fill="url(#grid)"/>
+    <rect width="1200" height="415" fill="url(#bg)"/>
+    <rect width="1200" height="415" fill="url(#grid)"/>
   </g>
-  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="17.5" fill="none" stroke="#1E3042" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="413.5" rx="17.5" fill="none" stroke="#1E3042" stroke-width="1.5"/>
 
   <!-- Top Header -->
   <text x="36" y="42" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2.4">SYSTEM STACK // ARCHITECTURAL LAYERS</text>
   <text x="1164" y="42" text-anchor="end" fill="#5D778D" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.2">GROUPED BY LAYER · NO PROFICIENCY SCORES</text>
 
   <!-- Subtle Horizontal Bus Connector between Row 1 and Row 2 -->
-  <line x1="60" y1="204" x2="1140" y2="204" stroke="#1B2E40" stroke-width="1.2" stroke-dasharray="4 5"/>
-  <circle class="motion" cy="204" r="3" fill="#5CECC4" opacity="0">
+  <line x1="60" y1="216" x2="1140" y2="216" stroke="#1B2E40" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <circle class="motion" cy="216" r="3" fill="#5CECC4" opacity="0">
     <animate attributeName="cx" values="60;1140" dur="9s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0.85;0.85;0" dur="9s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- ROW 1: Languages (356w) | Backend (400w) | Databases & Caching (340w) -->
+  <!-- ROW 1: Languages (352w) | Backend (456w) | Databases & Caching (288w) -->
   <!-- 01 · LANGUAGES -->
   <g>
-    <rect x="36" y="60" width="356" height="130" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
-    <rect x="36" y="60" width="356" height="3" rx="1.5" fill="#5CECC4" fill-opacity="0.7"/>
+    <rect x="36" y="60" width="352" height="142" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
+    <rect x="36" y="60" width="352" height="3" rx="1.5" fill="#5CECC4" fill-opacity="0.7"/>
     <text x="54" y="88" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">01 · LANGUAGES</text>
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600">
-      <rect x="54" y="104" width="66" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="87" y="122" text-anchor="middle" fill="#E8F3FA">Java</text>
+      <rect x="54" y="104" width="64" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="86" y="122" text-anchor="middle" fill="#E8F3FA">Java</text>
 
-      <rect x="128" y="104" width="108" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="182" y="122" text-anchor="middle" fill="#E8F3FA">TypeScript</text>
+      <rect x="126" y="104" width="76" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="164" y="122" text-anchor="middle" fill="#E8F3FA">Python</text>
 
-      <rect x="244" y="104" width="108" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="298" y="122" text-anchor="middle" fill="#E8F3FA">JavaScript</text>
+      <rect x="210" y="104" width="52" height="28" rx="6" fill="#10212E" stroke="#295956"/>
+      <text x="236" y="122" text-anchor="middle" fill="#8BEFD2">Go</text>
 
-      <rect x="54" y="142" width="80" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="94" y="160" text-anchor="middle" fill="#E8F3FA">Python</text>
+      <rect x="270" y="104" width="58" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="299" y="122" text-anchor="middle" fill="#E8F3FA">C++</text>
 
-      <rect x="142" y="142" width="58" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="171" y="160" text-anchor="middle" fill="#E8F3FA">SQL</text>
+      <rect x="54" y="142" width="106" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="107" y="160" text-anchor="middle" fill="#E8F3FA">TypeScript</text>
+
+      <rect x="168" y="142" width="106" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="221" y="160" text-anchor="middle" fill="#E8F3FA">JavaScript</text>
+
+      <rect x="282" y="142" width="56" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="310" y="160" text-anchor="middle" fill="#E8F3FA">SQL</text>
     </g>
   </g>
 
-  <!-- 02 · BACKEND -->
+  <!-- 02 · BACKEND & REAL-TIME -->
   <g>
-    <rect x="408" y="60" width="400" height="130" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
-    <rect x="408" y="60" width="400" height="3" rx="1.5" fill="#5CC8FF" fill-opacity="0.75"/>
-    <text x="426" y="88" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">02 · BACKEND &amp; REAL-TIME</text>
+    <rect x="404" y="60" width="456" height="142" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
+    <rect x="404" y="60" width="456" height="3" rx="1.5" fill="#5CC8FF" fill-opacity="0.75"/>
+    <text x="422" y="88" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">02 · BACKEND &amp; REAL-TIME</text>
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600">
-      <rect x="426" y="104" width="112" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="482" y="122" text-anchor="middle" fill="#E8F3FA">Spring Boot</text>
+      <rect x="422" y="104" width="110" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="477" y="122" text-anchor="middle" fill="#E8F3FA">Spring Boot</text>
 
-      <rect x="546" y="104" width="86" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="589" y="122" text-anchor="middle" fill="#E8F3FA">Node.js</text>
+      <rect x="540" y="104" width="80" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="580" y="122" text-anchor="middle" fill="#E8F3FA">FastAPI</text>
 
-      <rect x="640" y="104" width="84" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="682" y="122" text-anchor="middle" fill="#E8F3FA">Express</text>
+      <rect x="628" y="104" width="82" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="669" y="122" text-anchor="middle" fill="#E8F3FA">Node.js</text>
 
-      <rect x="426" y="142" width="84" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="468" y="160" text-anchor="middle" fill="#E8F3FA">FastAPI</text>
+      <rect x="718" y="104" width="98" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="767" y="122" text-anchor="middle" fill="#E8F3FA">Express.js</text>
 
-      <rect x="518" y="142" width="108" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="572" y="160" text-anchor="middle" fill="#8EDBFF">WebSockets</text>
+      <rect x="422" y="142" width="106" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="475" y="160" text-anchor="middle" fill="#8EDBFF">WebSockets</text>
 
-      <rect x="634" y="142" width="56" height="28" rx="6" fill="#10212E" stroke="#295956"/>
-      <text x="662" y="160" text-anchor="middle" fill="#8BEFD2">Yjs</text>
+      <rect x="536" y="142" width="90" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="581" y="160" text-anchor="middle" fill="#8EDBFF">Socket.IO</text>
+
+      <rect x="634" y="142" width="76" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="672" y="160" text-anchor="middle" fill="#8EDBFF">WebRTC</text>
+
+      <rect x="718" y="142" width="48" height="28" rx="6" fill="#10212E" stroke="#295956"/>
+      <text x="742" y="160" text-anchor="middle" fill="#8BEFD2">Yjs</text>
+
+      <rect x="774" y="142" width="70" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="809" y="160" text-anchor="middle" fill="#E8F3FA">OAuth2</text>
     </g>
   </g>
 
   <!-- 03 · DATABASES & CACHING -->
   <g>
-    <rect x="824" y="60" width="340" height="130" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
-    <rect x="824" y="60" width="340" height="3" rx="1.5" fill="#F5B971" fill-opacity="0.75"/>
-    <text x="842" y="88" fill="#F5B971" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">03 · DATABASES &amp; CACHING</text>
+    <rect x="876" y="60" width="288" height="142" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
+    <rect x="876" y="60" width="288" height="3" rx="1.5" fill="#F5B971" fill-opacity="0.75"/>
+    <text x="894" y="88" fill="#F5B971" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">03 · DATABASES &amp; CACHING</text>
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600">
-      <rect x="842" y="104" width="110" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="897" y="122" text-anchor="middle" fill="#E8F3FA">PostgreSQL</text>
+      <rect x="894" y="104" width="110" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="949" y="122" text-anchor="middle" fill="#E8F3FA">PostgreSQL</text>
 
-      <rect x="960" y="104" width="94" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="1007" y="122" text-anchor="middle" fill="#E8F3FA">MongoDB</text>
+      <rect x="1012" y="104" width="92" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="1058" y="122" text-anchor="middle" fill="#E8F3FA">MongoDB</text>
 
-      <rect x="842" y="142" width="74" height="28" rx="6" fill="#171C22" stroke="#53422D"/>
-      <text x="879" y="160" text-anchor="middle" fill="#F5B971">Redis</text>
+      <rect x="894" y="142" width="74" height="28" rx="6" fill="#171C22" stroke="#53422D"/>
+      <text x="931" y="160" text-anchor="middle" fill="#F5B971">Redis</text>
 
-      <rect x="924" y="142" width="58" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="953" y="160" text-anchor="middle" fill="#E8F3FA">arq</text>
+      <rect x="976" y="142" width="58" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="1005" y="160" text-anchor="middle" fill="#E8F3FA">arq</text>
     </g>
   </g>
 
-  <!-- ROW 2: Frontend (216w) | Mobile (196w) | Infrastructure & DevOps (356w) | AI & Dev Tooling (312w) -->
+  <!-- ROW 2: Frontend (204w) | Mobile (230w) | Infrastructure & DevOps (356w) | AI & Dev Tooling (290w) -->
   <!-- 04 · FRONTEND -->
   <g>
-    <rect x="36" y="218" width="216" height="126" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
-    <rect x="36" y="218" width="216" height="3" rx="1.5" fill="#5CC8FF" fill-opacity="0.65"/>
-    <text x="54" y="246" fill="#8EDBFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">04 · FRONTEND</text>
+    <rect x="36" y="232" width="204" height="136" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
+    <rect x="36" y="232" width="204" height="3" rx="1.5" fill="#5CC8FF" fill-opacity="0.65"/>
+    <text x="54" y="260" fill="#8EDBFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">04 · FRONTEND</text>
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600">
-      <rect x="54" y="264" width="74" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="91" y="282" text-anchor="middle" fill="#E8F3FA">React</text>
+      <rect x="54" y="278" width="74" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="91" y="296" text-anchor="middle" fill="#E8F3FA">React</text>
 
-      <rect x="136" y="264" width="84" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="178" y="282" text-anchor="middle" fill="#E8F3FA">Next.js</text>
+      <rect x="136" y="278" width="84" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="178" y="296" text-anchor="middle" fill="#E8F3FA">Next.js</text>
     </g>
   </g>
 
   <!-- 05 · MOBILE -->
   <g>
-    <rect x="268" y="218" width="196" height="126" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
-    <rect x="268" y="218" width="196" height="3" rx="1.5" fill="#5CECC4" fill-opacity="0.65"/>
-    <text x="286" y="246" fill="#8BEFD2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">05 · MOBILE</text>
+    <rect x="256" y="232" width="228" height="136" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
+    <rect x="256" y="232" width="228" height="3" rx="1.5" fill="#5CECC4" fill-opacity="0.65"/>
+    <text x="274" y="260" fill="#8BEFD2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">05 · MOBILE</text>
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600">
-      <rect x="286" y="264" width="128" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="350" y="282" text-anchor="middle" fill="#E8F3FA">React Native</text>
+      <rect x="274" y="278" width="128" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="338" y="296" text-anchor="middle" fill="#E8F3FA">React Native</text>
+
+      <rect x="274" y="316" width="136" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="342" y="334" text-anchor="middle" fill="#8BEFD2">Flutter · BLoC</text>
     </g>
   </g>
 
   <!-- 06 · INFRASTRUCTURE & DEVOPS -->
   <g>
-    <rect x="480" y="218" width="356" height="126" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
-    <rect x="480" y="218" width="356" height="3" rx="1.5" fill="#5CECC4" fill-opacity="0.7"/>
-    <text x="498" y="246" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">06 · INFRASTRUCTURE &amp; DEVOPS</text>
+    <rect x="500" y="232" width="358" height="136" rx="12" fill="#0C1621" stroke="#223B4E" stroke-width="1.3"/>
+    <rect x="500" y="232" width="358" height="3" rx="1.5" fill="#5CECC4" fill-opacity="0.7"/>
+    <text x="518" y="260" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">06 · INFRASTRUCTURE &amp; DEVOPS</text>
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600">
-      <rect x="498" y="262" width="78" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="537" y="280" text-anchor="middle" fill="#E8F3FA">Docker</text>
+      <rect x="518" y="278" width="76" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="556" y="296" text-anchor="middle" fill="#E8F3FA">Docker</text>
 
-      <rect x="584" y="262" width="108" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="638" y="280" text-anchor="middle" fill="#8EDBFF">Kubernetes</text>
+      <rect x="602" y="278" width="106" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="655" y="296" text-anchor="middle" fill="#8EDBFF">Kubernetes</text>
 
-      <rect x="700" y="262" width="48" height="28" rx="6" fill="#10212E" stroke="#4D3E2B"/>
-      <text x="724" y="280" text-anchor="middle" fill="#F5B971">k6</text>
+      <rect x="716" y="278" width="58" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="745" y="296" text-anchor="middle" fill="#E8F3FA">AWS</text>
 
-      <rect x="498" y="300" width="136" height="28" rx="6" fill="#10212E" stroke="#274659"/>
-      <text x="566" y="318" text-anchor="middle" fill="#E8F3FA">GitHub Actions</text>
+      <rect x="782" y="278" width="60" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="812" y="296" text-anchor="middle" fill="#E8F3FA">Nginx</text>
+
+      <rect x="518" y="316" width="142" height="28" rx="6" fill="#10212E" stroke="#274659"/>
+      <text x="589" y="334" text-anchor="middle" fill="#E8F3FA">GitHub Actions</text>
+
+      <rect x="668" y="316" width="48" height="28" rx="6" fill="#10212E" stroke="#4D3E2B"/>
+      <text x="692" y="334" text-anchor="middle" fill="#F5B971">k6</text>
     </g>
   </g>
 
   <!-- 07 · AI & DEVELOPER TOOLING -->
   <g>
-    <rect x="852" y="218" width="312" height="126" rx="12" fill="#111326" stroke="#363566" stroke-width="1.3"/>
-    <rect x="852" y="218" width="312" height="3" rx="1.5" fill="#A78BFA" fill-opacity="0.8"/>
-    <text x="870" y="246" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">07 · AI &amp; DEV TOOLING</text>
+    <rect x="874" y="232" width="290" height="136" rx="12" fill="#111326" stroke="#363566" stroke-width="1.3"/>
+    <rect x="874" y="232" width="290" height="3" rx="1.5" fill="#A78BFA" fill-opacity="0.8"/>
+    <text x="892" y="260" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">07 · AI &amp; DEV TOOLING</text>
     <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600">
-      <rect x="870" y="262" width="96" height="28" rx="6" fill="#171933" stroke="#3F3E7A"/>
-      <text x="918" y="280" text-anchor="middle" fill="#DDD2FF">ChromaDB</text>
+      <rect x="892" y="278" width="92" height="28" rx="6" fill="#171933" stroke="#3F3E7A"/>
+      <text x="938" y="296" text-anchor="middle" fill="#DDD2FF">ChromaDB</text>
 
-      <rect x="974" y="262" width="76" height="28" rx="6" fill="#171933" stroke="#3F3E7A"/>
-      <text x="1012" y="280" text-anchor="middle" fill="#DDD2FF">Ollama</text>
+      <rect x="992" y="278" width="76" height="28" rx="6" fill="#171933" stroke="#3F3E7A"/>
+      <text x="1030" y="296" text-anchor="middle" fill="#DDD2FF">Ollama</text>
 
-      <rect x="870" y="300" width="160" height="28" rx="6" fill="#171933" stroke="#3F3E7A"/>
-      <text x="950" y="318" text-anchor="middle" fill="#DDD2FF">Docker Sandboxing</text>
+      <rect x="1076" y="278" width="72" height="28" rx="6" fill="#171933" stroke="#3F3E7A"/>
+      <text x="1112" y="296" text-anchor="middle" fill="#DDD2FF">RAG</text>
+
+      <rect x="892" y="316" width="164" height="28" rx="6" fill="#171933" stroke="#3F3E7A"/>
+      <text x="974" y="334" text-anchor="middle" fill="#DDD2FF">Docker Sandboxing</text>
     </g>
   </g>
 
   <!-- Bottom Note -->
-  <text x="36" y="370" fill="#5D778D" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="0.8">
-    NOTE: AI &amp; DEV TOOLING ITEMS EXPLORED IN NEURASWE · STACK REFLECTS HANDS-ON PROJECT &amp; UPSTREAM USAGE
+  <text x="36" y="395" fill="#5D778D" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="0.8">
+    CORE FOCUS: DISTRIBUTED SYSTEMS · MICROSERVICES · SYSTEM DESIGN · LLM AGENTS (RAG) · STACK REFLECTS HANDS-ON USAGE
   </text>
 
   <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>

@@ -19,13 +19,17 @@
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
-## `01` · Engineering Philosophy
+## `01` · Engineering Philosophy & Experience
 
-I am **Gaurav Thakur**, a software engineering student focused on **backend engineering**, **distributed systems**, **full-stack development**, **real-time applications**, **AI-powered developer tooling**, and **open-source engineering**.
+I am **Gaurav Kumar Thakur**, a B.Tech Computer Science and Engineering undergraduate at **Maharishi Markandeshwar (Deemed to be) University** (Expected May 2028), focused on **backend engineering**, **distributed systems**, **full-stack development**, **real-time applications**, **AI-powered developer tooling**, and **open-source engineering**.
 
 I build systems to understand what happens beneath the abstraction when real workloads arrive: how concurrent edits converge in a shared workspace, how shifting ride state stays synchronized across two mobile clients, how inventory behaves under contention, and how an AI coding agent interacts safely with repositories, tests, and execution sandboxes.
 
-I completed a **three-month Software Engineering Trainee internship at FamilyShell**. Outside personal builds, contributing to established open-source repositories has shaped how I read unfamiliar codebases, write targeted regression tests, and iterate through upstream maintainer review.
+### Experience — Software Engineer Intern · FamilyShell LLP (`May 2026 – Aug 2026`)
+
+- **Latency & Data Model Redesign:** Cut Family Tree load latency from **`4.7 s` to `~1 s` (`~79%`)** by redesigning the module from a single global shared graph into isolated per-tree workspaces with embedded adjacency lists (**FastAPI**, **MongoDB**, **Flutter**).
+- **Concurrency & Graph Integrity:** Prevented inconsistent family graphs using **MongoDB transactions** for bilateral relationship sync, **optimistic concurrency control** (versioned documents), and a validation engine for cycles, age gaps, and marriage rules.
+- **Caching & Real-Time Surfaces:** Built **three Redis cache layers**, owner/viewer **RBAC**, invitations, real-time sockets, and **Flutter** views in **BLoC**.
 
 <br />
 
@@ -43,15 +47,15 @@ I completed a **three-month Software Engineering Trainee internship at FamilyShe
 
 ### Merged Upstream (`7`)
 
-| Pull Request | Ecosystem | Summary |
+| Pull Request | Ecosystem | Technical Summary |
 | :--- | :--- | :--- |
-| **[apache/beam #40625](https://github.com/apache/beam/pull/40625)** | Apache Beam | Resolving string annotations in callable type hints. |
-| **[apache/beam #40496](https://github.com/apache/beam/pull/40496)** | Apache Beam | Added opt-in lazy Dask side inputs with worker-safe partition computation. |
-| **[apache/beam #40631](https://github.com/apache/beam/pull/40631)** | Apache Beam | Preserving HTTP errors when quota responses have non-JSON bodies. |
-| **[kubernetes/kubernetes #143105](https://github.com/kubernetes/kubernetes/pull/143105)** | Kubernetes | Using the default dialer when connection-rotation receives a nil dial callback. |
-| **[kubernetes/perf-tests #4182](https://github.com/kubernetes/perf-tests/pull/4182)** | Kubernetes | Clarified pod startup status messages during rolling updates. |
-| **[kubernetes/website #57960](https://github.com/kubernetes/website/pull/57960)** | Kubernetes | Clearer `reservedSystemCPUs` precedence and incompatible kubelet cgroup settings. |
-| **[kubernetes-sigs/dra-example-driver #259](https://github.com/kubernetes-sigs/dra-example-driver/pull/259)** | Kubernetes SIGs | Restored CDI specs when prepared DRA claims are recovered from a checkpoint. |
+| **[kubernetes/kubernetes #143105](https://github.com/kubernetes/kubernetes/pull/143105)** | Kubernetes (`Go`) | Fixed a nil-pointer panic in `NewDialer` and `NewDialerWithTracker` (`client-go/connrotation`) by falling back to `net.Dialer.DialContext`; added tests run under `-race`. |
+| **[apache/beam #40496](https://github.com/apache/beam/pull/40496)** | Apache Beam (`Python`, `Dask`) | Bounded side-input memory to the largest partition via opt-in `--dask_lazy_side_inputs`, streaming bags per partition with `worker_client()` to avoid deadlocks; added 9 unit and distributed tests. |
+| **[apache/beam #40625](https://github.com/apache/beam/pull/40625)** | Apache Beam (`Python`) | Fixed string annotations and forward references degrading to `Any` in callable type hints by resolving via `typing.get_type_hints`; added tests. |
+| **[apache/beam #40631](https://github.com/apache/beam/pull/40631)** | Apache Beam | Stopped the quota-retry filter from masking `HttpError` with `JSONDecodeError` on non-JSON 403 responses. |
+| **[kubernetes-sigs/dra-example-driver #259](https://github.com/kubernetes-sigs/dra-example-driver/pull/259)** | Kubernetes SIGs | Recreated missing CDI specs when prepared DRA claims are restored from a checkpoint. |
+| **[kubernetes/perf-tests #4182](https://github.com/kubernetes/perf-tests/pull/4182)** | Kubernetes | Fixed ClusterLoader2 pod startup status messages during rolling updates. |
+| **[kubernetes/website #57960](https://github.com/kubernetes/website/pull/57960)** | Kubernetes | Corrected kubelet `reservedSystemCPUs` precedence and incompatible cgroup settings documentation. |
 
 ### Open Pull Requests — Proposed, Not Merged (`9`)
 
@@ -78,21 +82,21 @@ I completed a **three-month Software Engineering Trainee internship at FamilyShe
 
 ## `03` · Featured Engineering Systems
 
-Four systems built around distinct engineering problems — concurrency, shared state, real-time coordination, and sandboxed AI execution.
+Four systems built around distinct engineering problems — real-time collaboration, live mobility state, distributed inventory contention, and sandboxed AI code execution.
 
 ---
 
-### 01 · CodeCollab — Developer Collaboration Platform
+### 01 · CodeCollab — Real-Time Collaborative Development Environment
 
 <a href="https://github.com/Gaurav598/CodeCollab">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/projects/codecollab-mobile.svg" />
-    <img src="assets/projects/codecollab-desktop.svg" width="100%" alt="CodeCollab architecture: dual Monaco editors syncing via Yjs CRDT Node.js engine into Spring Boot API, Redis, and MongoDB." />
+    <img src="assets/projects/codecollab-desktop.svg" width="100%" alt="CodeCollab architecture: dual Monaco editors syncing via Yjs CRDT Node.js WebSocket service with WebRTC audio/video, STOMP chat, room RBAC, Spring Boot API, OAuth2/JWT, Redis rate limiting, and MongoDB." />
   </picture>
 </a>
 
-- **Problem solved:** Keeping concurrent multi-file code edits, user presence, chat, and code execution consistent in a shared developer workspace.
-- **Architecture:** **Next.js** frontend with **Monaco** and **Yjs** CRDT synchronization, paired with a **Node.js** sync service, **Spring Boot** API, **Redis**, and **MongoDB**.
+- **Problem solved:** Keeping concurrent multi-file code edits, audio/video communication, chat, room access control, and rate-limited code execution consistent in a shared developer environment.
+- **Architecture:** Multi-file collaborative editor syncing **Monaco** and **Yjs CRDT** documents over a **Node.js WebSocket** service, alongside **WebRTC** audio/video, **STOMP** chat, and **room RBAC** on a **Spring Boot** API and **Next.js** frontend with **MongoDB**. Secured with **Google/GitHub OAuth2** + **JWT**, with a code-execution API protected by **Redis rate limiting (`30 req/min` per user)** and packaged with **Docker Compose**.
 - **Repository:** [github.com/Gaurav598/CodeCollab ↗](https://github.com/Gaurav598/CodeCollab)
 
 ---
@@ -113,32 +117,32 @@ Four systems built around distinct engineering problems — concurrency, shared 
 
 ---
 
-### 03 · FlashFlow — Flash-Sale & Distributed Inventory Engine
+### 03 · FlashFlow — Distributed Flash Sale & Inventory Reservation Engine
 
 <a href="https://github.com/Gaurav598/FlashFlow-Distributed-Engine">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/projects/flashflow-mobile.svg" />
-    <img src="assets/projects/flashflow-desktop.svg" width="100%" alt="FlashFlow architecture: concurrent k6 burst traffic entering an API Gateway, funneling through an atomic Redis stock guard to Orders and MongoDB." />
+    <img src="assets/projects/flashflow-desktop.svg" width="100%" alt="FlashFlow architecture: four Node.js microservices behind an API Gateway with JWT verification, atomic Redis DECRBY/INCRBY inventory guard, MongoDB, Kubernetes NGINX ingress and HPAs, load-tested with k6." />
   </picture>
 </a>
 
-- **Problem solved:** Exploring inventory reservation and oversell prevention when many concurrent requests contend for limited stock during flash-sale bursts.
-- **Architecture:** An **API gateway** separating authentication, stock, and order services; **Redis** coordinates stock operations, **MongoDB** stores service data, and **Kubernetes** manifests plus a **k6** script support repeatable load experiments.
+- **Problem solved:** Rejecting over-subscribed requests cleanly when high-concurrency flash-sale bursts contend for limited stock.
+- **Architecture:** Four **Node.js** microservices (**API Gateway**, **Auth**, **Order**, **Stock**) with gateway-level **JWT** verification, atomic **Redis `DECRBY`** reservation and **`INCRBY`** correction, and **MongoDB** persistence — deployed with **Docker** and **Kubernetes** (**NGINX ingress**, **HPAs**) and load-tested with **k6**.
 - **Repository:** [github.com/Gaurav598/FlashFlow-Distributed-Engine ↗](https://github.com/Gaurav598/FlashFlow-Distributed-Engine)
 
 ---
 
-### 04 · NeuraSWE — AI Software Engineering Agent
+### 04 · NeuraSWE — Autonomous AI Software-Engineering Agent
 
 <a href="https://github.com/Gaurav598/NeuraSWE">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/projects/neuraswe-mobile.svg" />
-    <img src="assets/projects/neuraswe-desktop.svg" width="100%" alt="NeuraSWE architecture: GitHub and Jira webhooks queued via FastAPI and arq/Redis into a ReAct loop with Docker sandbox testing, PostgreSQL, and React streaming dashboard." />
+    <img src="assets/projects/neuraswe-desktop.svg" width="100%" alt="NeuraSWE architecture: framework-free 10-tool ReAct agent with AST RAG search, multi-LLM failover, FastAPI, arq/Redis, Socket.IO, Docker sandbox testing, and PR creation after tests pass." />
   </picture>
 </a>
 
-- **Problem solved:** Orchestrating an end-to-end prototype workflow that translates GitHub issues or Jira webhooks into queued, observable, sandbox-tested code changes.
-- **Architecture:** **FastAPI** service, **arq/Redis** worker queue, and ReAct-style runtime combining repository search, file edits, **Docker** sandbox command execution (with a local fallback), test runs, and optional pull-request creation; a **React** dashboard streams run activity while **PostgreSQL** persists run state (exploring **ChromaDB** and **Ollama**).
+- **Problem solved:** Translating GitHub issues and Jira tickets into queued, observable, sandbox-verified code changes that only open pull requests after tests pass.
+- **Architecture:** Framework-free **ReAct** agent (**10 tools, no LangChain**) built on **FastAPI**, **arq/Redis**, **Socket.IO**, **PostgreSQL**, and a **React** streaming dashboard with **Docker** sandbox execution (plus local fallback). Features **RAG code search** (**Python `ast` chunking**, **ChromaDB**) and **LLM failover** across **Gemini, Groq, OpenRouter, and Ollama** with key rotation and `429` cooldown; **`~77 pytest` tests** run in CI.
 - **Repository:** [github.com/Gaurav598/NeuraSWE ↗](https://github.com/Gaurav598/NeuraSWE)
 
 <br />
@@ -149,20 +153,21 @@ Four systems built around distinct engineering problems — concurrency, shared 
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/diagrams/toolkit-map-mobile.svg" />
-  <img src="assets/diagrams/toolkit-map-desktop.svg" width="100%" alt="Engineering Toolkit organized across Languages, Backend, Databases and Caching, Frontend, Mobile, Infrastructure and DevOps, and AI and Developer Tooling." />
+  <img src="assets/diagrams/toolkit-map-desktop.svg" width="100%" alt="Engineering Toolkit organized across Languages, Backend and Real-Time, Databases and Caching, Frontend, Mobile, Infrastructure and DevOps, and AI and Developer Tooling." />
 </picture>
 
 <details>
   <summary>Text index of technologies by architectural layer</summary>
   <br />
 
-- **Languages:** Java · TypeScript · JavaScript · Python · SQL
-- **Backend:** Spring Boot · Node.js · Express · FastAPI · WebSockets · Yjs
+- **Languages:** Java · Python · TypeScript · JavaScript · Go · C++ · SQL
+- **Backend & Real-Time:** Spring Boot · FastAPI · Node.js · Express.js · WebSockets · Socket.IO · WebRTC · Yjs · OAuth2
 - **Frontend:** React · Next.js
-- **Mobile:** React Native
+- **Mobile:** React Native · Flutter (BLoC)
 - **Databases & Caching:** PostgreSQL · MongoDB · Redis · arq
-- **Infrastructure & DevOps:** Docker · Kubernetes · GitHub Actions · k6
-- **AI & Developer Tooling** *(explored in NeuraSWE)*: ChromaDB · Ollama · Docker sandboxing
+- **Infrastructure & DevOps:** Docker · Kubernetes · AWS · Nginx · GitHub Actions (CI/CD) · k6
+- **AI & Developer Tooling** *(explored in NeuraSWE)*: AST RAG · ChromaDB · Ollama · Docker sandboxing
+- **Core CS:** Data Structures & Algorithms · OOP · Microservices · Distributed Systems · System Design
 
 </details>
 
@@ -170,11 +175,17 @@ Four systems built around distinct engineering problems — concurrency, shared 
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
-## `05` · Engineering Activity & Practice
+## `05` · Activity, Practice & Credentials
 
 <a href="https://leetcode.com/u/Gaurav598/">
-  <img src="assets/activity/practice-telemetry.svg" width="100%" alt="Problem-solving practice: September 2026 self-reported progress of 343 LeetCode problems and 404 Take U Forward problems; sets may overlap and are not a unique combined total." />
+  <img src="assets/activity/practice-telemetry.svg" width="100%" alt="Competitive programming and DSA practice: LeetCode Knight badge with 1939 contest rating and 600+ problems solved, alongside 404 Take U Forward problems practiced (sets may overlap)." />
 </a>
+
+### Cloud & AI Certifications
+
+- **Oracle Cloud Infrastructure Certified Architect Associate**
+- **Oracle OCI AI Foundations Associate** & **Agentic AI Foundations Associate**
+- **AWS Academy — Cloud Foundations**
 
 <br />
 
@@ -216,6 +227,8 @@ Four systems built around distinct engineering problems — concurrency, shared 
   <a href="https://github.com/Gaurav598"><strong>GitHub ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://leetcode.com/u/Gaurav598/"><strong>LeetCode ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:gr598895@gmail.com"><strong>Email ↗</strong></a>
 </p>
 
 <p align="center">
