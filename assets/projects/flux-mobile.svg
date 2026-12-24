@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="flux-m-title flux-m-desc">
+  <title id="flux-m-title">Flux — Real-Time Ride Booking Platform</title>
+  <desc id="flux-m-desc">Mobile architecture view of Flux showing dispatch radar, rider bidding, and WebSocket ride state broker.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070C14"/>
+      <stop offset="100%" stop-color="#0E1D34"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="720" height="400" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="720" height="400" fill="url(#bg)"/>
+    <rect x="0" y="0" width="5" height="400" fill="#5CC8FF"/>
+  </g>
+  <rect x="0.75" y="0.75" width="718.5" height="398.5" rx="17.5" fill="none" stroke="#1F334C" stroke-width="1.5"/>
+
+  <text x="34" y="44" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2.2">02 // REAL-TIME MOBILITY</text>
+  <rect x="528" y="26" width="158" height="26" rx="13" fill="#0F1D30" stroke="#284261"/>
+  <text x="607" y="43" text-anchor="middle" fill="#8FB4D8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600">DEMO / TEST BUILD</text>
+
+  <text x="32" y="102" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1">Flux</text>
+  <text x="34" y="138" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="20">Two React Native apps + Spring WebSocket state.</text>
+
+  <line x1="34" y1="162" x2="686" y2="162" stroke="#1C2E45" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <!-- Left Radar Mini Map -->
+  <rect x="34" y="182" width="294" height="186" rx="12" fill="#091320" stroke="#223A54" stroke-width="1.3"/>
+  <circle cx="152" cy="276" r="56" fill="none" stroke="#5CC8FF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 4"/>
+  <path d="M152 276 Q216 236 276 226" fill="none" stroke="#5CC8FF" stroke-width="2.2"/>
+  <path d="M84 224 Q118 252 152 276" fill="none" stroke="#818CF8" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <circle cx="84" cy="224" r="7" fill="#111E36" stroke="#818CF8" stroke-width="1.8"/>
+  <circle cx="152" cy="276" r="10" fill="#0B1E32" stroke="#5CC8FF" stroke-width="2"/>
+  <circle cx="152" cy="276" r="4" fill="#5CC8FF"/>
+  <circle cx="276" cy="226" r="7" fill="#0B1E32" stroke="#F2F7FB" stroke-width="1.8"/>
+  <text x="152" y="308" text-anchor="middle" fill="#8EDBFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700">DISPATCH RADAR</text>
+
+  <!-- Right State Flow -->
+  <rect x="352" y="182" width="334" height="186" rx="12" fill="#0C1727" stroke="#243E5C" stroke-width="1.3"/>
+  <text x="372" y="210" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2">WEBSOCKET STATE FLOW</text>
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700">
+    <rect x="372" y="226" width="136" height="34" rx="7" fill="#102238" stroke="#2D5278"/>
+    <text x="440" y="248" text-anchor="middle" fill="#DCEAF4">01 REQUEST</text>
+    <rect x="528" y="226" width="136" height="34" rx="7" fill="#102238" stroke="#4D5CA8"/>
+    <text x="596" y="248" text-anchor="middle" fill="#B7C4FF">02 BIDS</text>
+    <rect x="372" y="276" width="136" height="34" rx="7" fill="#102238" stroke="#2F668A"/>
+    <text x="440" y="298" text-anchor="middle" fill="#8EDBFF">03 MATCHED</text>
+    <rect x="528" y="276" width="136" height="34" rx="7" fill="#0F272E" stroke="#367C74"/>
+    <text x="596" y="298" text-anchor="middle" fill="#5CECC4">04 IN TRIP</text>
+  </g>
+  <text x="372" y="344" fill="#708CA6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11">SPRING BOOT · POSTGRES · REDIS</text>
+
+  <g class="motion">
+    <circle r="4" fill="#5CC8FF" opacity="0">
+      <animateMotion path="M152 276 Q216 236 276 226" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+</svg>

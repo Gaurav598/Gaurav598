@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Gaurav Thakur — Connect &amp; Collaborate</title>
+  <desc id="footer-desc">Closing engineering banner for Gaurav Thakur with animated telemetry horizon and contact links below.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B10"/>
+      <stop offset="50%" stop-color="#0C141E"/>
+      <stop offset="100%" stop-color="#0F1C2A"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5CECC4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#5CECC4" stop-opacity="0.7"/>
+      <stop offset="75%" stop-color="#5CC8FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#5CECC4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5CECC4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8EB7CE" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="185" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="185" fill="url(#bg)"/>
+    <rect width="1200" height="185" fill="url(#grid)"/>
+    <ellipse cx="600" cy="185" rx="460" ry="120" fill="url(#centerGlow)"/>
+
+    <!-- Subtle orbital arc rising from bottom -->
+    <circle cx="600" cy="495" r="355" fill="none" stroke="#22384C" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="600" cy="495" r="338" fill="none" stroke="#5CECC4" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Top horizon beam -->
+    <rect x="120" y="0" width="960" height="2" fill="url(#horizon)"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="183.5" rx="17.5" fill="none" stroke="#1E3042" stroke-width="1.5"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#5CC8FF" stroke-opacity="0.4" stroke-width="1.4" fill="none">
+    <path d="M18 30V18H30"/>
+    <path d="M1170 18H1182V30"/>
+    <path d="M18 155V167H30"/>
+    <path d="M1170 167H1182V155"/>
+  </g>
+
+  <!-- Center Editorial Closing -->
+  <g text-anchor="middle">
+    <text x="600" y="52" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="3">
+      EOF // GAURAV THAKUR · GAURAV598
+    </text>
+    <text x="600" y="96" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.4">
+      Engineering ideas into systems that work.
+    </text>
+    <text x="600" y="128" fill="#8FA8BC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15.5">
+      Open to engineering conversations, upstream collaboration, and technical deep dives.
+    </text>
+  </g>
+
+  <!-- Signal line with traveling pulse -->
+  <line x1="220" y1="156" x2="980" y2="156" stroke="url(#horizon)" stroke-width="1.5"/>
+  <circle cx="220" cy="156" r="3" fill="#5CECC4" fill-opacity="0.65"/>
+  <circle cx="600" cy="156" r="4" fill="#0D1925" stroke="#5CECC4" stroke-width="1.5"/>
+  <circle cx="980" cy="156" r="3" fill="#5CC8FF" fill-opacity="0.65"/>
+
+  <g class="motion">
+    <circle r="3.5" fill="#5CECC4" opacity="0">
+      <animateMotion path="M220 156 L980 156" dur="6.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="6.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+    }
+  </style>
+</svg>

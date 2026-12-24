@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="cc-m-title cc-m-desc">
+  <title id="cc-m-title">CodeCollab — Real-Time Developer Collaboration Platform</title>
+  <desc id="cc-m-desc">Mobile architecture view of CodeCollab showing dual editors syncing through Yjs CRDT into Spring Boot API and Redis/MongoDB.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080E14"/>
+      <stop offset="100%" stop-color="#0D202B"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8EB7CE" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="720" height="400" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="720" height="400" fill="url(#bg)"/>
+    <rect width="720" height="400" fill="url(#grid)"/>
+    <rect x="0" y="0" width="5" height="400" fill="#5CECC4"/>
+  </g>
+  <rect x="0.75" y="0.75" width="718.5" height="398.5" rx="17.5" fill="none" stroke="#1E3344" stroke-width="1.5"/>
+
+  <text x="34" y="44" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2.2">01 // COLLABORATIVE WORKSPACE</text>
+  <text x="32" y="102" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1">CodeCollab</text>
+  <text x="34" y="138" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="20">Multi-file coding workspace with Yjs CRDT sync.</text>
+
+  <line x1="34" y1="162" x2="686" y2="162" stroke="#1C3142" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <!-- Compact Diagram -->
+  <g>
+    <rect x="34" y="186" width="150" height="78" rx="10" fill="#0B1620" stroke="#234154" stroke-width="1.3"/>
+    <circle cx="50" cy="204" r="3.5" fill="#5CECC4"/>
+    <text x="62" y="208" fill="#8BEFD2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700">DEV_A</text>
+    <rect x="48" y="224" width="74" height="5" rx="2.5" fill="#2A4A5E"/>
+    <rect x="48" y="238" width="102" height="5" rx="2.5" fill="#5CECC4" fill-opacity="0.6"/>
+
+    <rect x="34" y="282" width="150" height="78" rx="10" fill="#0B1620" stroke="#234154" stroke-width="1.3"/>
+    <circle cx="50" cy="300" r="3.5" fill="#5CC8FF"/>
+    <text x="62" y="304" fill="#8EDBFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700">DEV_B</text>
+    <rect x="48" y="320" width="90" height="5" rx="2.5" fill="#2A4A5E"/>
+    <rect x="48" y="334" width="66" height="5" rx="2.5" fill="#5CC8FF" fill-opacity="0.65"/>
+
+    <path d="M184 225 C228 225, 232 270, 274 273" fill="none" stroke="#5CECC4" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M184 321 C228 321, 232 276, 274 273" fill="none" stroke="#5CC8FF" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M366 273 L432 273" fill="none" stroke="#5CECC4" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M532 273 L580 273" fill="none" stroke="#5CC8FF" stroke-opacity="0.55" stroke-width="2"/>
+
+    <polygon points="320,227 366,250 366,296 320,319 274,296 274,250" fill="#0E222E" stroke="#5CECC4" stroke-width="2"/>
+    <text x="320" y="269" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700">YJS</text>
+    <text x="320" y="286" text-anchor="middle" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600">CRDT</text>
+
+    <rect x="432" y="242" width="100" height="62" rx="10" fill="#0E1E2B" stroke="#5CC8FF" stroke-width="1.6"/>
+    <text x="482" y="269" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700">SPRING</text>
+    <text x="482" y="286" text-anchor="middle" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10">API</text>
+
+    <rect x="580" y="232" width="106" height="82" rx="10" fill="#0D1C28" stroke="#2D5566" stroke-width="1.4"/>
+    <text x="633" y="265" text-anchor="middle" fill="#DCEAF4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700">REDIS</text>
+    <text x="633" y="289" text-anchor="middle" fill="#8EAEC2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700">MONGO</text>
+
+    <g class="motion">
+      <circle r="4" fill="#5CECC4" opacity="0">
+        <animateMotion path="M184 225 C228 225, 232 270, 274 273" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M366 273 L580 273" dur="4.5s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="4.5s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+</svg>

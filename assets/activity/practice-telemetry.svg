@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" role="img" aria-labelledby="prac-title prac-desc">
+  <title id="prac-title">Problem Solving and Systems Practice Telemetry</title>
+  <desc id="prac-desc">Self-reported September 2026 practice progress: 343 LeetCode problems and 404 Take U Forward problems. Sets may overlap and are not a unique combined total.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B10"/>
+      <stop offset="60%" stop-color="#0C1520"/>
+      <stop offset="100%" stop-color="#0F1C2A"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5CECC4" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#5CECC4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#5CC8FF" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8EB7CE" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="175" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="175" fill="url(#bg)"/>
+    <rect width="1200" height="175" fill="url(#grid)"/>
+    <!-- Subtle bottom-edge signal wave (clear of text) -->
+    <path d="M0 165 Q150 158 300 165 T600 164 T900 166 T1200 161" fill="none" stroke="url(#wave)" stroke-width="1.4"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="173.5" rx="15.5" fill="none" stroke="#1E3042" stroke-width="1.5"/>
+
+  <!-- Left Context -->
+  <g>
+    <text x="38" y="44" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2.2">ALGORITHMS &amp; FUNDAMENTALS // SELF-REPORTED</text>
+    <text x="38" y="84" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="700">Continuous DSA &amp; System Design Practice</text>
+    <text x="38" y="114" fill="#9BB2C4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="15">Practicing data structures, algorithms, backend fundamentals, and system design.</text>
+    <text x="38" y="144" fill="#637E94" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="0.8">SNAPSHOT: SEPTEMBER 2026 · SETS MAY OVERLAP (NOT A UNIQUE COMBINED TOTAL)</text>
+  </g>
+
+  <!-- Right Two Metric Modules -->
+  <g>
+    <rect x="752" y="30" width="194" height="114" rx="12" fill="#0D1C24" stroke="#265B54" stroke-width="1.3"/>
+    <text x="772" y="56" fill="#8BEFD2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.3">LEETCODE</text>
+    <text x="772" y="106" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="42" font-weight="800">343</text>
+    <text x="772" y="128" fill="#6F9A94" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5">PROBLEMS SOLVED</text>
+
+    <rect x="966" y="30" width="196" height="114" rx="12" fill="#0D1927" stroke="#274A6B" stroke-width="1.3"/>
+    <text x="986" y="56" fill="#8EDBFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.3">TAKE U FORWARD</text>
+    <text x="986" y="106" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="42" font-weight="800">404</text>
+    <text x="986" y="128" fill="#6F93B0" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5">PROBLEMS SOLVED</text>
+  </g>
+
+  <g class="motion">
+    <circle r="3" fill="#5CECC4" opacity="0">
+      <animateMotion path="M0 165 Q150 158 300 165 T600 164 T900 166 T1200 161" dur="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0.9;0" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+</svg>

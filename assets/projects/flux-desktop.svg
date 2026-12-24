@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="flux-title flux-desc">
+  <title id="flux-title">Flux — Real-Time Ride Booking Platform</title>
+  <desc id="flux-desc">Architecture illustration of Flux showing a dark geospatial dispatch map with passenger pickup radar, rider bid routing, WebSocket state machine, PostgreSQL, and Redis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070C14"/>
+      <stop offset="55%" stop-color="#0B1525"/>
+      <stop offset="100%" stop-color="#0E1D34"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5CC8FF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CC8FF" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#5CC8FF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#5CC8FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath>
+    <clipPath id="mapClip"><rect x="574" y="28" width="320" height="244" rx="12"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect x="0" y="0" width="5" height="300" fill="url(#accentBar)"/>
+    <line x1="548" y1="32" x2="548" y2="268" stroke="#1C2E45" stroke-width="1" stroke-dasharray="3 5"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="#1F334C" stroke-width="1.5"/>
+
+  <!-- Left Editorial Block -->
+  <g>
+    <text x="44" y="50" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">02 // REAL-TIME MOBILITY</text>
+
+    <!-- Honest Demo/Test Scope Tag -->
+    <rect x="392" y="34" width="132" height="24" rx="12" fill="#0F1D30" stroke="#284261"/>
+    <text x="458" y="50" text-anchor="middle" fill="#8FB4D8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">DEMO / TEST BUILD</text>
+
+    <text x="42" y="114" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-1">Flux</text>
+    <text x="44" y="150" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Passenger requests, rider bidding, and live trip state</text>
+    <text x="44" y="175" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">coordinated across two React Native mobile apps.</text>
+
+    <!-- Stack Chips -->
+    <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600">
+      <rect x="44" y="206" width="114" height="25" rx="5" fill="#0E1C2E" stroke="#243D5C"/>
+      <text x="101" y="222" text-anchor="middle" fill="#8EDBFF">React Native</text>
+
+      <rect x="166" y="206" width="102" height="25" rx="5" fill="#0E1C2E" stroke="#243D5C"/>
+      <text x="217" y="222" text-anchor="middle" fill="#8EDBFF">Spring Boot</text>
+
+      <rect x="276" y="206" width="98" height="25" rx="5" fill="#0E1C2E" stroke="#2E547A"/>
+      <text x="325" y="222" text-anchor="middle" fill="#5CC8FF">WebSockets</text>
+
+      <rect x="44" y="240" width="98" height="25" rx="5" fill="#0E1C2E" stroke="#243D5C"/>
+      <text x="93" y="256" text-anchor="middle" fill="#B5C9D7">PostgreSQL</text>
+
+      <rect x="150" y="240" width="66" height="25" rx="5" fill="#0E1C2E" stroke="#243D5C"/>
+      <text x="183" y="256" text-anchor="middle" fill="#B5C9D7">Redis</text>
+
+      <text x="234" y="256" fill="#637E94" font-size="10.5" letter-spacing="0.8">VIEW REPOSITORY ↗</text>
+    </g>
+  </g>
+
+  <!-- Right Bespoke Diagram: Geospatial Dispatch Radar + WS State Broker -->
+  <g>
+    <!-- Dark Map Frame -->
+    <rect x="574" y="28" width="320" height="244" rx="12" fill="#091320" stroke="#223A54" stroke-width="1.3"/>
+    <g clip-path="url(#mapClip)">
+      <!-- Stylized Road Topology -->
+      <g stroke="#182C42" stroke-width="1.4" fill="none">
+        <path d="M560 80 L908 112"/>
+        <path d="M560 176 L908 154"/>
+        <path d="M560 244 L908 228"/>
+        <path d="M636 20 L612 280"/>
+        <path d="M742 20 L768 280"/>
+        <path d="M842 20 L822 280"/>
+        <path d="M574 220 Q704 162 894 64" stroke="#1E3854" stroke-width="2"/>
+      </g>
+
+      <!-- Radar Pulse centered at Pickup (700, 158) -->
+      <circle cx="700" cy="158" r="96" fill="url(#radarGlow)"/>
+      <circle cx="700" cy="158" r="46" fill="none" stroke="#5CC8FF" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="3 4"/>
+      <circle cx="700" cy="158" r="82" fill="none" stroke="#5CC8FF" stroke-opacity="0.16" stroke-width="1"/>
+      <circle class="motion" cx="700" cy="158" r="14" fill="none" stroke="#5CC8FF" stroke-width="1.4">
+        <animate attributeName="r" values="14;78;14" dur="5.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0;0.65" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Active Route Path (Pickup -> Dropoff) -->
+      <path d="M700 158 Q776 112 848 92" fill="none" stroke="#5CC8FF" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Rider Bid Paths -->
+      <path d="M618 96 Q652 132 700 158" fill="none" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.75"/>
+      <path d="M642 230 Q672 198 700 158" fill="none" stroke="#5CECC4" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.75"/>
+
+      <!-- Rider Nodes -->
+      <circle cx="618" cy="96" r="8" fill="#111E36" stroke="#818CF8" stroke-width="1.6"/>
+      <circle cx="618" cy="96" r="2.6" fill="#818CF8"/>
+      <text x="618" y="80" text-anchor="middle" fill="#A5B4FC" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="700">RIDER_1</text>
+
+      <circle cx="642" cy="230" r="8" fill="#102530" stroke="#5CECC4" stroke-width="1.6"/>
+      <circle cx="642" cy="230" r="2.6" fill="#5CECC4"/>
+      <text x="642" y="253" text-anchor="middle" fill="#8BEFD2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="700">RIDER_2</text>
+
+      <!-- Pickup Pin -->
+      <circle cx="700" cy="158" r="10" fill="#0B1E32" stroke="#5CC8FF" stroke-width="2"/>
+      <circle cx="700" cy="158" r="4" fill="#5CC8FF"/>
+      <text x="700" y="184" text-anchor="middle" fill="#E4F4FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" font-weight="700">PICKUP</text>
+
+      <!-- Dropoff Pin -->
+      <circle cx="848" cy="92" r="8" fill="#0B1E32" stroke="#F2F7FB" stroke-width="1.8"/>
+      <circle cx="848" cy="92" r="3" fill="#5CC8FF"/>
+      <text x="848" y="76" text-anchor="middle" fill="#B2C7D6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="700">DROP</text>
+
+      <!-- Animated Route Vehicle + Bid Signals -->
+      <g class="motion">
+        <circle r="3.6" fill="#5CC8FF" opacity="0">
+          <animateMotion path="M700 158 Q776 112 848 92" dur="4.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="4.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3" fill="#818CF8" opacity="0">
+          <animateMotion path="M618 96 Q652 132 700 158" dur="3.6s" begin="0.5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="0.5s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3" fill="#5CECC4" opacity="0">
+          <animateMotion path="M642 230 Q672 198 700 158" dur="4.1s" begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="4.1s" begin="1.4s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Map Overlay Label -->
+      <rect x="586" y="40" width="124" height="20" rx="4" fill="#0B1626" fill-opacity="0.88" stroke="#223A54"/>
+      <text x="648" y="53" text-anchor="middle" fill="#8EDBFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="700" letter-spacing="0.8">LIVE DISPATCH MAP</text>
+    </g>
+
+    <!-- Connector from Map to WS State Panel -->
+    <line x1="894" y1="150" x2="930" y2="150" stroke="#5CC8FF" stroke-opacity="0.6" stroke-width="1.8"/>
+    <circle class="motion" cy="150" r="3" fill="#5CC8FF">
+      <animate attributeName="cx" values="894;930" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Right State Machine & Persistence Column -->
+    <g>
+      <rect x="930" y="28" width="238" height="162" rx="12" fill="#0C1727" stroke="#243E5C" stroke-width="1.3"/>
+      <text x="948" y="52" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">WS STATE BROKER</text>
+
+      <!-- 4 Ride States -->
+      <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700">
+        <rect x="948" y="66" width="94" height="28" rx="6" fill="#102238" stroke="#2D5278"/>
+        <text x="995" y="84" text-anchor="middle" fill="#DCEAF4">01 REQUEST</text>
+
+        <rect x="1058" y="66" width="94" height="28" rx="6" fill="#102238" stroke="#4D5CA8"/>
+        <text x="1105" y="84" text-anchor="middle" fill="#B7C4FF">02 BIDS</text>
+
+        <rect x="948" y="108" width="94" height="28" rx="6" fill="#102238" stroke="#2F668A"/>
+        <text x="995" y="126" text-anchor="middle" fill="#8EDBFF">03 MATCHED</text>
+
+        <rect x="1058" y="108" width="94" height="28" rx="6" fill="#0F272E" stroke="#367C74"/>
+        <text x="1105" y="126" text-anchor="middle" fill="#5CECC4">04 IN TRIP</text>
+
+        <!-- Small flow arrows -->
+        <path d="M1042 80 L1056 80" stroke="#5CC8FF" stroke-width="1.3"/>
+        <path d="M1042 122 L1056 122" stroke="#5CECC4" stroke-width="1.3"/>
+      </g>
+      <text x="948" y="168" fill="#708CA6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9">2× REACT NATIVE ↔ SPRING WS</text>
+
+      <!-- Storage Strip below -->
+      <rect x="930" y="206" width="112" height="66" rx="10" fill="#0C1727" stroke="#233A52"/>
+      <text x="986" y="234" text-anchor="middle" fill="#DCEAF4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700">POSTGRES</text>
+      <text x="986" y="251" text-anchor="middle" fill="#6F8CA6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5">TRIPS · USERS</text>
+
+      <rect x="1056" y="206" width="112" height="66" rx="10" fill="#0C1727" stroke="#233A52"/>
+      <text x="1112" y="234" text-anchor="middle" fill="#DCEAF4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700">REDIS</text>
+      <text x="1112" y="251" text-anchor="middle" fill="#6F8CA6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5">LIVE STATE</text>
+    </g>
+  </g>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+  </style>
+</svg>

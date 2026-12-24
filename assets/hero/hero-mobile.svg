@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 590" role="img" aria-labelledby="hero-m-title hero-m-desc">
+  <title id="hero-m-title">Gaurav Thakur — Engineering ideas into systems that work</title>
+  <desc id="hero-m-desc">Mobile systems telemetry showcase for Gaurav Thakur covering backend engineering, distributed systems, real-time applications, AI tooling, and open source.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B10"/>
+      <stop offset="55%" stop-color="#0C141E"/>
+      <stop offset="100%" stop-color="#0F1C2A"/>
+    </linearGradient>
+    <linearGradient id="nameFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2F7FB"/>
+      <stop offset="100%" stop-color="#B8D2E3"/>
+    </linearGradient>
+    <linearGradient id="signalBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5CECC4"/>
+      <stop offset="55%" stop-color="#5CC8FF"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="glowMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CECC4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5CECC4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8EB7CE" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="panelClip">
+      <rect width="720" height="590" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#panelClip)">
+    <rect width="720" height="590" fill="url(#bg)"/>
+    <rect width="720" height="590" fill="url(#grid)"/>
+    <circle cx="360" cy="465" r="240" fill="url(#glowMint)"/>
+    <rect x="0" y="587" width="720" height="3" fill="url(#signalBar)" fill-opacity="0.8"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="718.5" height="588.5" rx="21.5" fill="none" stroke="#1E3042" stroke-width="1.5"/>
+
+  <!-- Top Strip -->
+  <rect x="34" y="32" width="46" height="38" rx="10" fill="#0F1E2B" stroke="#5CECC4" stroke-opacity="0.6" stroke-width="1.4"/>
+  <circle cx="48" cy="51" r="3" fill="#5CECC4"/>
+  <text x="58" y="58" fill="#E8F9F4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="18" font-weight="700">G</text>
+  <text x="96" y="56" fill="#7D98AE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="14" font-weight="600" letter-spacing="2.4">ENGINEERING IN MOTION</text>
+
+  <!-- Active Status Badge -->
+  <rect x="34" y="88" width="322" height="32" rx="16" fill="#0D1925" stroke="#1E3548" stroke-width="1.1"/>
+  <circle cx="54" cy="104" r="4.5" fill="#5CECC4"/>
+  <text x="70" y="109" fill="#B7CFDF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1">ACTIVE · SYSTEMS &amp; OPEN SOURCE</text>
+
+  <!-- Display Name -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif">
+    <text x="32" y="212" fill="#F2F7FB" font-size="88" font-weight="800" letter-spacing="-1.5">GAURAV</text>
+    <text x="32" y="294" fill="url(#nameFade)" font-size="88" font-weight="800" letter-spacing="-1.5">THAKUR</text>
+    <rect x="36" y="320" width="4" height="38" rx="2" fill="#5CECC4"/>
+    <text x="54" y="347" fill="#DCEAF4" font-size="25" font-weight="600">Engineering ideas into systems that work.</text>
+  </g>
+
+  <!-- Domain Tags -->
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="600" letter-spacing="0.8">
+    <rect x="36" y="378" width="112" height="30" rx="7" fill="#0F1C28" stroke="#22384C"/>
+    <text x="92" y="398" text-anchor="middle" fill="#8BEFD2">BACKEND</text>
+
+    <rect x="160" y="378" width="218" height="30" rx="7" fill="#0F1C28" stroke="#22384C"/>
+    <text x="269" y="398" text-anchor="middle" fill="#8EDBFF">DISTRIBUTED SYSTEMS</text>
+
+    <rect x="390" y="378" width="132" height="30" rx="7" fill="#0F1C28" stroke="#22384C"/>
+    <text x="456" y="398" text-anchor="middle" fill="#C4B5FD">AI TOOLING</text>
+
+    <rect x="534" y="378" width="146" height="30" rx="7" fill="#0F1C28" stroke="#22384C"/>
+    <text x="607" y="398" text-anchor="middle" fill="#8BEFD2">OPEN SOURCE</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="36" y1="432" x2="684" y2="432" stroke="#1C2E3F" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <!-- Bottom Compact Topology -->
+  <g>
+    <path d="M88 504 Q190 456 286 476 Q360 492 436 476 Q532 456 632 504" fill="none" stroke="#5CECC4" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M88 504 Q196 548 360 510 Q524 548 632 504" fill="none" stroke="#5CC8FF" stroke-opacity="0.42" stroke-width="2"/>
+
+    <g fill="#0E1E2B" stroke-width="2">
+      <circle cx="88" cy="504" r="13" stroke="#5CECC4"/>
+      <circle cx="222" cy="474" r="13" stroke="#5CECC4"/>
+      <circle cx="360" cy="508" r="22" stroke="#5CECC4"/>
+      <circle cx="498" cy="474" r="13" stroke="#5CC8FF"/>
+      <circle cx="632" cy="504" r="13" stroke="#A78BFA"/>
+    </g>
+    <circle cx="88" cy="504" r="4" fill="#5CECC4"/>
+    <circle cx="222" cy="474" r="4" fill="#5CECC4"/>
+    <circle cx="498" cy="474" r="4" fill="#5CC8FF"/>
+    <circle cx="632" cy="504" r="4" fill="#A78BFA"/>
+    <text x="360" y="512" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" font-weight="700">CORE</text>
+
+    <g fill="#9BB6C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.1">
+      <text x="88" y="546" text-anchor="middle">INGRESS</text>
+      <text x="222" y="452" text-anchor="middle">SYNC</text>
+      <text x="360" y="556" text-anchor="middle" fill="#5CECC4">STATE</text>
+      <text x="498" y="452" text-anchor="middle">COMPUTE</text>
+      <text x="632" y="546" text-anchor="middle">SANDBOX</text>
+    </g>
+
+    <g class="motion">
+      <circle r="4.5" fill="#5CECC4" opacity="0">
+        <animateMotion path="M88 504 Q190 456 286 476 Q360 492 436 476 Q532 456 632 504" dur="6.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="6.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M88 504 Q196 548 360 510 Q524 548 632 504" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+    }
+  </style>
+</svg>

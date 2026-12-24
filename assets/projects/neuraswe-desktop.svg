@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="ns-title ns-desc">
+  <title id="ns-title">NeuraSWE — AI Software Engineering Agent</title>
+  <desc id="ns-desc">Architecture illustration of NeuraSWE showing GitHub and Jira webhooks queuing via FastAPI and arq/Redis into a ReAct orbital loop for repo search, edits, and Docker sandbox tests, emitting pull requests and live React updates.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090A14"/>
+      <stop offset="55%" stop-color="#111326"/>
+      <stop offset="100%" stop-color="#151933"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#5CC8FF"/>
+    </linearGradient>
+    <radialGradient id="violetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#5CC8FF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#A79BE8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle cx="888" cy="150" r="210" fill="url(#violetGlow)"/>
+    <rect x="0" y="0" width="5" height="300" fill="url(#accentBar)"/>
+    <line x1="548" y1="32" x2="548" y2="268" stroke="#252846" stroke-width="1" stroke-dasharray="3 5"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="#292D4E" stroke-width="1.5"/>
+
+  <!-- Left Editorial Block -->
+  <g>
+    <text x="44" y="50" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">04 // AI ENGINEERING AGENT</text>
+    <text x="42" y="114" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-1">NeuraSWE</text>
+    <text x="44" y="150" fill="#BCC3DC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Issue &amp; Jira webhook agent running ReAct search,</text>
+    <text x="44" y="175" fill="#BCC3DC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">file edits, sandboxed tests, and streamed PR runs.</text>
+
+    <!-- Stack Chips -->
+    <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600">
+      <rect x="44" y="206" width="76" height="25" rx="5" fill="#161830" stroke="#373669"/>
+      <text x="82" y="222" text-anchor="middle" fill="#C4B5FD">FastAPI</text>
+
+      <rect x="128" y="206" width="96" height="25" rx="5" fill="#161830" stroke="#373669"/>
+      <text x="176" y="222" text-anchor="middle" fill="#C4B5FD">arq / Redis</text>
+
+      <rect x="232" y="206" width="72" height="25" rx="5" fill="#161830" stroke="#2B4866"/>
+      <text x="268" y="222" text-anchor="middle" fill="#8EDBFF">Docker</text>
+
+      <rect x="312" y="206" width="62" height="25" rx="5" fill="#161830" stroke="#2B4866"/>
+      <text x="343" y="222" text-anchor="middle" fill="#8EDBFF">React</text>
+
+      <rect x="382" y="206" width="98" height="25" rx="5" fill="#161830" stroke="#313957"/>
+      <text x="431" y="222" text-anchor="middle" fill="#BAC6DC">PostgreSQL</text>
+
+      <rect x="44" y="240" width="88" height="25" rx="5" fill="#161830" stroke="#373669"/>
+      <text x="88" y="256" text-anchor="middle" fill="#C4B5FD">ChromaDB</text>
+
+      <rect x="140" y="240" width="70" height="25" rx="5" fill="#161830" stroke="#373669"/>
+      <text x="175" y="256" text-anchor="middle" fill="#C4B5FD">Ollama</text>
+
+      <text x="228" y="256" fill="#777FA3" font-size="10.5" letter-spacing="0.8">VIEW REPOSITORY ↗</text>
+    </g>
+  </g>
+
+  <!-- Right Bespoke Diagram: Webhook Queue -> Orbital ReAct Loop -> PR + Stream -->
+  <g>
+    <!-- Inlet Column: Webhook + Queue -->
+    <rect x="576" y="72" width="136" height="62" rx="10" fill="#12152A" stroke="#42407A" stroke-width="1.4"/>
+    <text x="644" y="99" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700">GH / JIRA</text>
+    <text x="644" y="116" text-anchor="middle" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">WEBHOOK</text>
+
+    <line x1="644" y1="134" x2="644" y2="164" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.6"/>
+
+    <rect x="576" y="164" width="136" height="62" rx="10" fill="#12152A" stroke="#344E73" stroke-width="1.4"/>
+    <text x="644" y="191" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700">ARQ / REDIS</text>
+    <text x="644" y="208" text-anchor="middle" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">WORKER QUEUE</text>
+
+    <!-- Connector into ReAct Orbit -->
+    <path d="M712 195 C750 195, 762 150, 816 150" fill="none" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.65"/>
+
+    <!-- Centerpiece: Orbital ReAct Agent Loop centered at (892, 150) -->
+    <g>
+      <circle cx="892" cy="150" r="72" fill="none" stroke="#3D3C75" stroke-width="1.8" stroke-dasharray="6 5"/>
+      <circle cx="892" cy="150" r="52" fill="none" stroke="#A78BFA" stroke-opacity="0.28" stroke-width="1.2"/>
+
+      <!-- Central Agent Core -->
+      <circle cx="892" cy="150" r="32" fill="#171936" stroke="#A78BFA" stroke-width="2"/>
+      <text x="892" y="147" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700">ReAct</text>
+      <text x="892" y="161" text-anchor="middle" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">RUNTIME</text>
+
+      <!-- Orbit Stage 1: SEARCH (Top, outside orbit) -->
+      <rect x="844" y="34" width="96" height="27" rx="13.5" fill="#141833" stroke="#A78BFA" stroke-width="1.4"/>
+      <text x="892" y="51" text-anchor="middle" fill="#E4DCFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700">1. SEARCH</text>
+
+      <!-- Orbit Stage 2: EDIT (Bottom Left, outside orbit) -->
+      <rect x="782" y="236" width="88" height="27" rx="13.5" fill="#141833" stroke="#5CC8FF" stroke-width="1.4"/>
+      <text x="826" y="253" text-anchor="middle" fill="#B5E6FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700">2. EDIT</text>
+
+      <!-- Orbit Stage 3: SANDBOX (Bottom Right, outside orbit) -->
+      <rect x="904" y="236" width="106" height="27" rx="13.5" fill="#11202E" stroke="#5CECC4" stroke-width="1.4"/>
+      <text x="957" y="253" text-anchor="middle" fill="#8BEFD2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700">3. SANDBOX</text>
+
+      <!-- Orbital Animated Pulse gliding cleanly on r=72 ring -->
+      <g class="motion" transform="translate(892, 150)">
+        <g>
+          <circle cx="0" cy="-72" r="4.2" fill="#A78BFA"/>
+          <circle cx="0" cy="-72" r="8" fill="#A78BFA" fill-opacity="0.25"/>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+        </g>
+        <g>
+          <circle cx="0" cy="72" r="3.4" fill="#5CC8FF"/>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Output Branch: Verified PR & React Stream -->
+    <path d="M964 134 C1000 116, 1012 102, 1044 102" fill="none" stroke="#5CECC4" stroke-width="1.8" stroke-opacity="0.7"/>
+    <path d="M964 166 C1000 184, 1012 202, 1044 202" fill="none" stroke="#5CC8FF" stroke-width="1.6" stroke-opacity="0.6"/>
+
+    <rect x="1044" y="68" width="124" height="68" rx="10" fill="#102128" stroke="#5CECC4" stroke-width="1.6"/>
+    <text x="1106" y="98" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700">PULL REQ</text>
+    <text x="1106" y="116" text-anchor="middle" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600">OPTIONAL PR</text>
+
+    <rect x="1044" y="168" width="124" height="68" rx="10" fill="#12182D" stroke="#365578" stroke-width="1.4"/>
+    <text x="1106" y="198" text-anchor="middle" fill="#DCEAF4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700">REACT UI</text>
+    <text x="1106" y="216" text-anchor="middle" fill="#7FA6C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5">STREAM · PGSQL</text>
+
+    <!-- Inlet & Outlet Animated Packets -->
+    <g class="motion">
+      <circle r="3.4" fill="#A78BFA" opacity="0">
+        <animateMotion path="M712 195 C750 195, 762 150, 816 150" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3.4" fill="#5CECC4" opacity="0">
+        <animateMotion path="M964 134 C1000 116, 1012 102, 1044 102" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+  </style>
+</svg>
