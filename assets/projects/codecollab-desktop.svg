@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="cc-title cc-desc">
+  <title id="cc-title">CodeCollab — Real-Time Developer Collaboration Platform</title>
+  <desc id="cc-desc">Architecture illustration showing two concurrent Monaco code editors converging through a Yjs CRDT Node.js sync engine into a Spring Boot API, Redis, and MongoDB.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080E14"/>
+      <stop offset="55%" stop-color="#0C1722"/>
+      <stop offset="100%" stop-color="#0D202B"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5CECC4"/>
+      <stop offset="100%" stop-color="#5CC8FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CECC4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5CECC4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8EB7CE" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle cx="880" cy="150" r="240" fill="url(#glow)"/>
+    <rect x="0" y="0" width="5" height="300" fill="url(#accentBar)"/>
+    <line x1="548" y1="32" x2="548" y2="268" stroke="#1B2E3F" stroke-width="1" stroke-dasharray="3 5"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="#1E3344" stroke-width="1.5"/>
+
+  <!-- Left Editorial Block -->
+  <g>
+    <text x="44" y="50" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">01 // COLLABORATIVE WORKSPACE</text>
+    <text x="42" y="114" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-1">CodeCollab</text>
+    <text x="44" y="150" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Shared multi-file coding with real-time CRDT sync,</text>
+    <text x="44" y="175" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">live presence, chat, and code execution.</text>
+
+    <!-- Stack Chips (2 tidy rows) -->
+    <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600">
+      <rect x="44" y="206" width="76" height="25" rx="5" fill="#0F202D" stroke="#223D50"/>
+      <text x="82" y="222" text-anchor="middle" fill="#8BEFD2">Next.js</text>
+
+      <rect x="128" y="206" width="72" height="25" rx="5" fill="#0F202D" stroke="#223D50"/>
+      <text x="164" y="222" text-anchor="middle" fill="#8BEFD2">Monaco</text>
+
+      <rect x="208" y="206" width="52" height="25" rx="5" fill="#0F202D" stroke="#2B5956"/>
+      <text x="234" y="222" text-anchor="middle" fill="#5CECC4">Yjs</text>
+
+      <rect x="268" y="206" width="102" height="25" rx="5" fill="#0F202D" stroke="#223D50"/>
+      <text x="319" y="222" text-anchor="middle" fill="#8EDBFF">Spring Boot</text>
+
+      <rect x="378" y="206" width="78" height="25" rx="5" fill="#0F202D" stroke="#223D50"/>
+      <text x="417" y="222" text-anchor="middle" fill="#8EDBFF">Node.js</text>
+
+      <rect x="44" y="240" width="66" height="25" rx="5" fill="#0F202D" stroke="#223D50"/>
+      <text x="77" y="256" text-anchor="middle" fill="#B5C9D7">Redis</text>
+
+      <rect x="118" y="240" width="84" height="25" rx="5" fill="#0F202D" stroke="#223D50"/>
+      <text x="160" y="256" text-anchor="middle" fill="#B5C9D7">MongoDB</text>
+
+      <text x="218" y="256" fill="#637E94" font-size="10.5" letter-spacing="0.8">VIEW REPOSITORY ↗</text>
+    </g>
+  </g>
+
+  <!-- Right Bespoke Diagram: Multi-Cursor CRDT Sync Workspace -->
+  <g>
+    <!-- Editor Pane A (Top Left of diagram) -->
+    <g>
+      <rect x="576" y="42" width="164" height="94" rx="10" fill="#0B1620" stroke="#234154" stroke-width="1.3"/>
+      <rect x="576" y="42" width="164" height="22" rx="10" fill="#102230"/>
+      <rect x="576" y="54" width="164" height="10" fill="#102230"/>
+      <circle cx="590" cy="53" r="3" fill="#5CECC4"/>
+      <text x="600" y="57" fill="#8BEFD2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" font-weight="700">DEV_A · editor.ts</text>
+      <!-- Code bars -->
+      <rect x="590" y="76" width="54" height="5" rx="2.5" fill="#2A4A5E"/>
+      <rect x="650" y="76" width="38" height="5" rx="2.5" fill="#5CECC4" fill-opacity="0.7"/>
+      <rect x="590" y="92" width="88" height="5" rx="2.5" fill="#233D4F"/>
+      <rect x="590" y="108" width="44" height="5" rx="2.5" fill="#233D4F"/>
+      <rect x="640" y="108" width="52" height="5" rx="2.5" fill="#5CC8FF" fill-opacity="0.55"/>
+      <!-- Live Cursor A -->
+      <rect class="motion" x="692" y="73" width="2" height="11" fill="#5CECC4">
+        <animate attributeName="opacity" values="1;0.15;1" dur="1.3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Editor Pane B (Bottom Left of diagram) -->
+    <g>
+      <rect x="576" y="164" width="164" height="94" rx="10" fill="#0B1620" stroke="#234154" stroke-width="1.3"/>
+      <rect x="576" y="164" width="164" height="22" rx="10" fill="#102230"/>
+      <rect x="576" y="176" width="164" height="10" fill="#102230"/>
+      <circle cx="590" cy="175" r="3" fill="#5CC8FF"/>
+      <text x="600" y="179" fill="#8EDBFF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" font-weight="700">DEV_B · editor.ts</text>
+      <!-- Code bars -->
+      <rect x="590" y="198" width="54" height="5" rx="2.5" fill="#2A4A5E"/>
+      <rect x="650" y="198" width="38" height="5" rx="2.5" fill="#5CECC4" fill-opacity="0.55"/>
+      <rect x="590" y="214" width="66" height="5" rx="2.5" fill="#233D4F"/>
+      <rect x="662" y="214" width="46" height="5" rx="2.5" fill="#5CC8FF" fill-opacity="0.75"/>
+      <rect x="590" y="230" width="78" height="5" rx="2.5" fill="#233D4F"/>
+      <!-- Live Cursor B -->
+      <rect class="motion" x="711" y="211" width="2" height="11" fill="#5CC8FF">
+        <animate attributeName="opacity" values="0.15;1;0.15" dur="1.3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Convergence Paths into Yjs CRDT Hub -->
+    <g fill="none" stroke-width="1.8" stroke-linecap="round">
+      <path d="M740 89 C786 89, 792 146, 834 150" stroke="#5CECC4" stroke-opacity="0.55"/>
+      <path d="M740 211 C786 211, 792 154, 834 150" stroke="#5CC8FF" stroke-opacity="0.55"/>
+      <!-- Hub to API & Data -->
+      <path d="M926 150 L988 150" stroke="#5CECC4" stroke-opacity="0.55"/>
+      <path d="M1070 132 C1095 112, 1095 88, 1110 86" stroke="#5CC8FF" stroke-opacity="0.45"/>
+      <path d="M1070 168 C1095 188, 1095 212, 1110 214" stroke="#5CECC4" stroke-opacity="0.45"/>
+      <path d="M880 198 L880 232" stroke="#5CECC4" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+    </g>
+
+    <!-- Central Hex-Style Yjs CRDT Sync Node -->
+    <g>
+      <polygon points="880,104 924,127 924,173 880,196 836,173 836,127" fill="#0E222E" stroke="#5CECC4" stroke-width="1.8"/>
+      <polygon points="880,113 915,132 915,168 880,187 845,168 845,132" fill="#122E3D" stroke="#5CC8FF" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="880" y="146" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700">YJS</text>
+      <text x="880" y="161" text-anchor="middle" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="600">CRDT SYNC</text>
+    </g>
+
+    <!-- Presence / Exec Strip under Hub -->
+    <rect x="822" y="232" width="116" height="28" rx="6" fill="#0D1C28" stroke="#213B4D"/>
+    <text x="880" y="250" text-anchor="middle" fill="#8EAEC2" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" font-weight="700" letter-spacing="0.7">CHAT · EXEC</text>
+
+    <!-- Spring Boot API Node -->
+    <rect x="988" y="122" width="84" height="56" rx="10" fill="#0E1E2B" stroke="#5CC8FF" stroke-width="1.5"/>
+    <text x="1030" y="146" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="700">SPRING</text>
+    <text x="1030" y="162" text-anchor="middle" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" font-weight="600">API</text>
+
+    <!-- Redis & MongoDB Persistence Nodes -->
+    <rect x="1102" y="64" width="66" height="44" rx="8" fill="#0D1C28" stroke="#2D5566"/>
+    <text x="1135" y="84" text-anchor="middle" fill="#DCEAF4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700">REDIS</text>
+    <text x="1135" y="98" text-anchor="middle" fill="#6F94A8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8">PUB/SUB</text>
+
+    <rect x="1102" y="192" width="66" height="44" rx="8" fill="#0D1C28" stroke="#2D5566"/>
+    <text x="1135" y="212" text-anchor="middle" fill="#DCEAF4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700">MONGO</text>
+    <text x="1135" y="226" text-anchor="middle" fill="#6F94A8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8">DOCS</text>
+
+    <!-- Animated CRDT Merge Packets -->
+    <g class="motion">
+      <circle r="3.6" fill="#5CECC4" opacity="0">
+        <animateMotion path="M740 89 C786 89, 792 146, 834 150" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3.6" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M740 211 C786 211, 792 154, 834 150" dur="4.2s" begin="1.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" begin="1.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3.2" fill="#5CECC4" opacity="0">
+        <animateMotion path="M926 150 L988 150" dur="3.2s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M834 150 C792 146, 786 89, 740 89" dur="5.2s" begin="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.9;0.9;0" dur="5.2s" begin="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+  </style>
+</svg>

@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Gaurav Thakur — Engineering ideas into systems that work</title>
+  <desc id="hero-desc">Animated systems telemetry showcase for Gaurav Thakur covering backend engineering, distributed systems, real-time applications, AI tooling, and open source.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B10"/>
+      <stop offset="55%" stop-color="#0C141E"/>
+      <stop offset="100%" stop-color="#0F1C2A"/>
+    </linearGradient>
+    <linearGradient id="nameFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2F7FB"/>
+      <stop offset="100%" stop-color="#B8D2E3"/>
+    </linearGradient>
+    <linearGradient id="signalBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5CECC4"/>
+      <stop offset="55%" stop-color="#5CC8FF"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="vertRule" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5CECC4"/>
+      <stop offset="100%" stop-color="#5CC8FF"/>
+    </linearGradient>
+    <linearGradient id="conduitA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5CECC4" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#5CC8FF" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="conduitB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5CC8FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.65"/>
+    </linearGradient>
+    <radialGradient id="glowMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CECC4" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#5CECC4" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#5CECC4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CC8FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5CC8FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8EB7CE" stroke-opacity="0.055" stroke-width="1"/>
+      <circle cx="0" cy="0" r="0.9" fill="#8EB7CE" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="panelClip">
+      <rect width="1200" height="420" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#panelClip)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)"/>
+    <circle cx="925" cy="215" r="270" fill="url(#glowMint)"/>
+    <circle cx="1060" cy="145" r="200" fill="url(#glowCyan)"/>
+
+    <!-- Subtle vertical architectural divider -->
+    <line x1="690" y1="84" x2="690" y2="372" stroke="#1C2E3F" stroke-width="1" stroke-dasharray="3 5"/>
+
+    <!-- Corner registration marks -->
+    <g stroke="#5CECC4" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+      <path d="M18 32V18H32"/>
+      <path d="M1168 18H1182V32"/>
+      <path d="M18 388V402H32"/>
+      <path d="M1168 402H1182V388"/>
+    </g>
+
+    <!-- Bottom luminous horizon rule -->
+    <rect x="0" y="417" width="1200" height="3" fill="url(#signalBar)" fill-opacity="0.75"/>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="19.5" fill="none" stroke="#1E3042" stroke-width="1.5"/>
+
+  <!-- Top Telemetry Header -->
+  <g>
+    <!-- Monogram Emblem -->
+    <rect x="46" y="34" width="42" height="34" rx="9" fill="#0F1E2B" stroke="#5CECC4" stroke-opacity="0.6" stroke-width="1.2"/>
+    <circle cx="58" cy="51" r="2.6" fill="#5CECC4"/>
+    <text x="66" y="57" fill="#E8F9F4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="16" font-weight="700">G</text>
+
+    <text x="102" y="55" fill="#7D98AE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="2.4">
+      ENGINEERING IN MOTION <tspan fill="#5CECC4">//</tspan> GAURAV598
+    </text>
+
+    <!-- Grounded Status Pill -->
+    <rect x="868" y="36" width="284" height="30" rx="15" fill="#0D1925" stroke="#1E3548" stroke-width="1.1"/>
+    <circle cx="886" cy="51" r="4" fill="#5CECC4"/>
+    <circle class="motion" cx="886" cy="51" r="4" fill="none" stroke="#5CECC4" stroke-width="1.4">
+      <animate attributeName="r" values="4;10;4" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0;0.75" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="900" y="55" fill="#B7CFDF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1.1">ACTIVE · SYSTEMS &amp; OPEN SOURCE</text>
+  </g>
+
+  <!-- Left Editorial Identity -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif">
+    <text x="44" y="160" fill="#F2F7FB" font-size="78" font-weight="800" letter-spacing="-1.5">GAURAV</text>
+    <text x="44" y="234" fill="url(#nameFade)" font-size="78" font-weight="800" letter-spacing="-1.5">THAKUR</text>
+
+    <!-- Core Thesis -->
+    <rect x="48" y="261" width="3.5" height="34" rx="1.75" fill="url(#vertRule)"/>
+    <text x="64" y="285" fill="#DCEAF4" font-size="21" font-weight="600" letter-spacing="0.1">Engineering ideas into systems that work.</text>
+  </g>
+
+  <!-- Domain Focus Tags -->
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">
+    <rect x="48" y="318" width="84" height="27" rx="6" fill="#0F1C28" stroke="#22384C"/>
+    <text x="90" y="335" text-anchor="middle" fill="#8BEFD2">BACKEND</text>
+
+    <rect x="140" y="318" width="182" height="27" rx="6" fill="#0F1C28" stroke="#22384C"/>
+    <text x="231" y="335" text-anchor="middle" fill="#8EDBFF">DISTRIBUTED SYSTEMS</text>
+
+    <rect x="330" y="318" width="96" height="27" rx="6" fill="#0F1C28" stroke="#22384C"/>
+    <text x="378" y="335" text-anchor="middle" fill="#B7C9D7">REAL-TIME</text>
+
+    <rect x="434" y="318" width="104" height="27" rx="6" fill="#0F1C28" stroke="#22384C"/>
+    <text x="486" y="335" text-anchor="middle" fill="#C4B5FD">AI TOOLING</text>
+
+    <rect x="546" y="318" width="116" height="27" rx="6" fill="#0F1C28" stroke="#22384C"/>
+    <text x="604" y="335" text-anchor="middle" fill="#8BEFD2">OPEN SOURCE</text>
+  </g>
+
+  <!-- Bottom Coordinate Metadata -->
+  <text x="48" y="392" fill="#5D778D" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.4">
+    FOCUS // CONCURRENCY · SHARED STATE · FAULT TOLERANCE · UPSTREAM REVIEW
+  </text>
+
+  <!-- Right Kinetic Systems Topology -->
+  <g>
+    <!-- Concentric Orbital Instrumentation Rings -->
+    <g transform="translate(935, 224)">
+      <circle r="144" fill="none" stroke="#23384C" stroke-width="1" stroke-dasharray="4 7">
+        <animateTransform class="motion" attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="98" fill="none" stroke="#1E3447" stroke-width="1"/>
+      <circle r="52" fill="none" stroke="#5CECC4" stroke-opacity="0.22" stroke-width="1.1"/>
+      <!-- Compass Ticks -->
+      <g stroke="#3A5872" stroke-width="1.2">
+        <line x1="0" y1="-151" x2="0" y2="-143"/>
+        <line x1="0" y1="143" x2="0" y2="151"/>
+        <line x1="-151" y1="0" x2="-143" y2="0"/>
+        <line x1="143" y1="0" x2="151" y2="0"/>
+      </g>
+    </g>
+
+    <!-- Curved Network Conduits -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M748 184 Q822 126 878 112" stroke="url(#conduitA)" stroke-width="1.6" stroke-opacity="0.55"/>
+      <path d="M878 112 Q968 94 1054 128" stroke="url(#conduitA)" stroke-width="1.6" stroke-opacity="0.55"/>
+      <path d="M1054 128 Q1112 168 1114 234" stroke="url(#conduitB)" stroke-width="1.6" stroke-opacity="0.55"/>
+      <path d="M1114 234 Q1090 302 1032 332" stroke="url(#conduitB)" stroke-width="1.6" stroke-opacity="0.5"/>
+      <path d="M748 184 Q840 202 935 224" stroke="url(#conduitA)" stroke-width="1.8" stroke-opacity="0.65"/>
+      <path d="M935 224 Q1025 228 1114 234" stroke="url(#conduitA)" stroke-width="1.8" stroke-opacity="0.65"/>
+      <path d="M878 112 Q912 168 935 224" stroke="#5CECC4" stroke-width="1.3" stroke-opacity="0.38"/>
+      <path d="M1054 128 Q998 176 935 224" stroke="#5CC8FF" stroke-width="1.3" stroke-opacity="0.38"/>
+      <path d="M935 224 Q876 286 804 320" stroke="#A78BFA" stroke-width="1.5" stroke-opacity="0.5"/>
+      <path d="M935 224 Q982 284 1032 332" stroke="#5CECC4" stroke-width="1.5" stroke-opacity="0.5"/>
+      <path d="M748 184 Q756 266 804 320" stroke="#5CC8FF" stroke-width="1.2" stroke-opacity="0.3" stroke-dasharray="3 4"/>
+    </g>
+
+    <!-- Central Core Node -->
+    <g>
+      <circle cx="935" cy="224" r="28" fill="#0D1D2A" stroke="#5CECC4" stroke-width="1.8"/>
+      <circle cx="935" cy="224" r="19" fill="#122B3B" stroke="#5CC8FF" stroke-opacity="0.45" stroke-width="1"/>
+      <circle class="motion" cx="935" cy="224" r="28" fill="none" stroke="#5CECC4" stroke-width="1.2">
+        <animate attributeName="r" values="28;42;28" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0;0.45" dur="4.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="935" y="221" text-anchor="middle" fill="#F2F7FB" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="1">CORE</text>
+      <text x="935" y="233" text-anchor="middle" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="8.5" font-weight="600" letter-spacing="0.8">STATE</text>
+    </g>
+
+    <!-- Satellite Nodes -->
+    <g>
+      <!-- INGRESS -->
+      <circle cx="748" cy="184" r="11" fill="#0E1E2B" stroke="#5CECC4" stroke-width="1.6"/>
+      <circle cx="748" cy="184" r="3.4" fill="#5CECC4"/>
+      <text x="748" y="164" text-anchor="middle" fill="#9BB6C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.2">INGRESS</text>
+
+      <!-- SYNC MESH -->
+      <circle cx="878" cy="112" r="12" fill="#0E1E2B" stroke="#5CECC4" stroke-width="1.6"/>
+      <circle cx="878" cy="112" r="3.6" fill="#5CECC4"/>
+      <text x="878" y="92" text-anchor="middle" fill="#9BB6C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.2">SYNC MESH</text>
+
+      <!-- COMPUTE -->
+      <circle cx="1054" cy="128" r="12" fill="#0E1E2B" stroke="#5CC8FF" stroke-width="1.6"/>
+      <circle cx="1054" cy="128" r="3.6" fill="#5CC8FF"/>
+      <text x="1054" y="108" text-anchor="middle" fill="#9BB6C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.2">COMPUTE</text>
+
+      <!-- EVENT BUS -->
+      <circle cx="1114" cy="234" r="11" fill="#0E1E2B" stroke="#5CC8FF" stroke-width="1.6"/>
+      <circle cx="1114" cy="234" r="3.4" fill="#5CC8FF"/>
+      <text x="1114" y="261" text-anchor="middle" fill="#9BB6C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.2">EVENTS</text>
+
+      <!-- STORAGE -->
+      <circle cx="1032" cy="332" r="11" fill="#0E1E2B" stroke="#5CECC4" stroke-width="1.6"/>
+      <circle cx="1032" cy="332" r="3.4" fill="#5CECC4"/>
+      <text x="1032" y="358" text-anchor="middle" fill="#9BB6C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.2">STORAGE</text>
+
+      <!-- SANDBOX -->
+      <circle cx="804" cy="320" r="11" fill="#0E1E2B" stroke="#A78BFA" stroke-width="1.6"/>
+      <circle cx="804" cy="320" r="3.4" fill="#A78BFA"/>
+      <text x="804" y="346" text-anchor="middle" fill="#B5A6E8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.2">SANDBOX</text>
+    </g>
+
+    <!-- Animated Signal Packets -->
+    <g class="motion">
+      <circle r="3.8" fill="#5CECC4" opacity="0">
+        <animateMotion path="M748 184 Q840 202 935 224 Q1025 228 1114 234" dur="5.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="5.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3.4" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M748 184 Q822 126 878 112 Q968 94 1054 128 Q1112 168 1114 234" dur="8.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="8.4s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3.4" fill="#A78BFA" opacity="0">
+        <animateMotion path="M935 224 Q876 286 804 320" dur="4.6s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4.6s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3.4" fill="#5CECC4" opacity="0">
+        <animateMotion path="M1054 128 Q998 176 935 224 Q982 284 1032 332" dur="6.8s" begin="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="6.8s" begin="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="1152" y="392" text-anchor="end" fill="#5D778D" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.4">
+      SYS.TOPO // MESH
+    </text>
+  </g>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+    }
+  </style>
+</svg>
