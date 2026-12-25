@@ -178,7 +178,7 @@ Four systems built around distinct engineering problems — real-time collaborat
 ## `05` · Activity, Practice & Credentials
 
 <a href="https://leetcode.com/u/Gaurav598/">
-  <img src="assets/activity/practice-telemetry.svg" width="100%" alt="Competitive programming and DSA practice: LeetCode Knight badge with 1939 contest rating and 600+ problems solved, alongside 404 Take U Forward problems practiced (sets may overlap)." />
+  <img src="assets/activity/practice-telemetry.svg" width="100%" alt="Competitive programming and DSA practice: LeetCode Knight badge with 1987 contest rating and 700+ problems solved, alongside 450+ Take U Forward problems practiced (sets may overlap)." />
 </a>
 
 ### Cloud & AI Certifications
