@@ -1,8 +1,8 @@
 <p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg" />
-  <img src="assets/hero/hero-desktop.svg" width="70%" alt="Gaurav Thakur — Engineering ideas into systems that work. Backend engineering, distributed systems, real-time applications, AI tooling, and open source with an animated distributed topology." />
-</picture>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg" />
+    <img src="assets/hero/hero-desktop.svg" width="70%" alt="Gaurav Thakur — Engineering ideas into systems that work. Backend engineering, distributed systems, real-time applications, AI tooling, and open source with an animated distributed topology." />
+  </picture>
 </p>
 
 <p align="center">
@@ -44,7 +44,6 @@
 <details>
 <summary><strong>Open Pull Requests (9) — proposed, not merged · click to expand</strong></summary>
 <br />
-
 
 | Pull Request | Ecosystem | Proposed Change |
 | :--- | :--- | :--- |
@@ -166,6 +165,7 @@
   <sub>Generated daily via GitHub Actions · <a href="https://github.com/Gaurav598?tab=overview">View contribution history directly ↗</a> if the animation is unavailable.</sub>
 </p>
 
+<br />
 
 <p align="center">
   <a href="https://gaurav598.github.io/PortFolio/"><img src="assets/icons/portfolio.svg" width="22" height="22" align="absmiddle" alt="" /> <strong>Portfolio</strong></a>

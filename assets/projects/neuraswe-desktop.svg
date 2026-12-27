@@ -33,7 +33,7 @@
 
   <!-- Left Editorial Block -->
   <g>
-    <text x="44" y="50" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">04 // AI ENGINEERING AGENT</text>
+    <text x="44" y="50" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">01 // AI ENGINEERING AGENT</text>
     <text x="42" y="114" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-1">NeuraSWE</text>
     <text x="44" y="150" fill="#BCC3DC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Framework-free ReAct agent (10 tools) with AST RAG,</text>
     <text x="44" y="175" fill="#BCC3DC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">multi-LLM failover, Docker sandbox, and CI tests.</text>

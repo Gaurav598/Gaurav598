@@ -32,7 +32,7 @@
 
   <!-- Left Editorial Block -->
   <g>
-    <text x="44" y="50" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">01 // COLLABORATIVE WORKSPACE</text>
+    <text x="44" y="50" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">02 // COLLABORATIVE WORKSPACE</text>
     <text x="42" y="114" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-1">CollabCode</text>
     <text x="44" y="150" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">Multi-file CRDT editor with WebRTC audio/video,</text>
     <text x="44" y="175" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="500">STOMP chat, OAuth2/RBAC, and rate-limited exec.</text>

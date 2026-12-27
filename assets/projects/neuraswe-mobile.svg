@@ -15,7 +15,7 @@
   </g>
   <rect x="0.75" y="0.75" width="718.5" height="398.5" rx="17.5" fill="none" stroke="#292D4E" stroke-width="1.5"/>
 
-  <text x="34" y="44" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2.2">04 // AI ENGINEERING AGENT</text>
+  <text x="34" y="44" fill="#A78BFA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2.2">01 // AI ENGINEERING AGENT</text>
   <text x="32" y="102" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1">NeuraSWE</text>
   <text x="34" y="138" fill="#BCC3DC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="20">Webhook-driven ReAct loop with Docker sandbox.</text>
 

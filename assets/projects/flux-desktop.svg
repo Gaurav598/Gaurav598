@@ -29,7 +29,7 @@
 
   <!-- Left Editorial Block -->
   <g>
-    <text x="44" y="50" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">02 // REAL-TIME MOBILITY</text>
+    <text x="44" y="50" fill="#5CC8FF" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4">04 // REAL-TIME MOBILITY</text>
 
     <!-- Honest Demo/Test Scope Tag -->
     <rect x="392" y="34" width="132" height="24" rx="12" fill="#0F1D30" stroke="#284261"/>
