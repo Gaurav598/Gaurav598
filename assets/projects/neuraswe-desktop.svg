@@ -108,9 +108,11 @@
         <g>
           <circle cx="0" cy="-72" r="4.2" fill="#A78BFA"/>
           <circle cx="0" cy="-72" r="8" fill="#A78BFA" fill-opacity="0.25"/>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
         </g>
         <g>
           <circle cx="0" cy="72" r="3.4" fill="#5CC8FF"/>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
         </g>
       </g>
     </g>
@@ -130,8 +132,12 @@
     <!-- Inlet & Outlet Animated Packets -->
     <g class="motion">
       <circle r="3.4" fill="#A78BFA" opacity="0">
+        <animateMotion path="M712 195 C750 195, 762 150, 816 150" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" repeatCount="indefinite"/>
       </circle>
       <circle r="3.4" fill="#5CECC4" opacity="0">
+        <animateMotion path="M964 134 C1000 116, 1012 102, 1044 102" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
       </circle>
     </g>
   </g>

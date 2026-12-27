@@ -52,6 +52,7 @@
   <g class="motion" transform="translate(358, 274)">
     <g>
       <circle cx="0" cy="-62" r="4.2" fill="#A78BFA"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
     </g>
   </g>
   <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>

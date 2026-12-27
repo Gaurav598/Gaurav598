@@ -113,10 +113,16 @@
       <!-- Animated Route Vehicle + Bid Signals -->
       <g class="motion">
         <circle r="3.6" fill="#5CC8FF" opacity="0">
+          <animateMotion path="M700 158 Q776 112 848 92" dur="4.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="4.8s" repeatCount="indefinite"/>
         </circle>
         <circle r="3" fill="#818CF8" opacity="0">
+          <animateMotion path="M618 96 Q652 132 700 158" dur="3.6s" begin="0.5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="0.5s" repeatCount="indefinite"/>
         </circle>
         <circle r="3" fill="#5CECC4" opacity="0">
+          <animateMotion path="M642 230 Q672 198 700 158" dur="4.1s" begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="4.1s" begin="1.4s" repeatCount="indefinite"/>
         </circle>
       </g>
 
@@ -128,6 +134,7 @@
     <!-- Connector from Map to WS State Panel -->
     <line x1="894" y1="150" x2="930" y2="150" stroke="#5CC8FF" stroke-opacity="0.6" stroke-width="1.8"/>
     <circle class="motion" cy="150" r="3" fill="#5CC8FF">
+      <animate attributeName="cx" values="894;930" dur="2.2s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/>
     </circle>
 

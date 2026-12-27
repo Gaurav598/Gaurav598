@@ -52,6 +52,8 @@
 
   <g class="motion">
     <circle r="4" fill="#5CC8FF" opacity="0">
+      <animateMotion path="M152 276 Q216 236 276 226" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="4.5s" repeatCount="indefinite"/>
     </circle>
   </g>
   <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
