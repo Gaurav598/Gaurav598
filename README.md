@@ -60,7 +60,4 @@ Java · Python · TypeScript · Go · Spring Boot · FastAPI · Node.js · React
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gaurav598/Gaurav598/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="contributions" src="https://raw.githubusercontent.com/Gaurav598/Gaurav598/output/github-contribution-grid-snake.svg" />
-</picture>
+![snake](https://raw.githubusercontent.com/Gaurav598/Gaurav598/output/github-contribution-grid-snake.svg)
