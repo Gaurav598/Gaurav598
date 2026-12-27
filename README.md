@@ -1,43 +1,25 @@
-<img src="assets/hero/hero.svg" width="100%" alt="Gaurav Thakur — Software Engineer" />
+# Hi, I'm Gaurav 👋
 
-<p align="center">
-  <a href="https://gaurav598.github.io/PortFolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/gaurav-thakur-193619321/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/Gaurav598/">LeetCode</a> &nbsp;·&nbsp;
-  <a href="mailto:gr598895@gmail.com">Email</a>
-</p>
+Software engineer into **backend systems**, **distributed systems** and **AI tooling**. B.Tech CSE student, open source contributor to Kubernetes and Apache Beam.
 
-<br />
+[Portfolio](https://gaurav598.github.io/PortFolio/) · [LinkedIn](https://www.linkedin.com/in/gaurav-thakur-193619321/) · [LeetCode](https://leetcode.com/u/Gaurav598/) · [Email](mailto:gr598895@gmail.com)
 
-<h3 align="center">Selected work</h3>
+## Projects
 
-<table align="center">
-  <tr>
-    <td><a href="https://github.com/Gaurav598/NeuraSWE"><img src="assets/projects/card-neuraswe.svg" width="100%" alt="NeuraSWE" /></a></td>
-    <td><a href="https://github.com/Gaurav598/CollabCode"><img src="assets/projects/card-collabcode.svg" width="100%" alt="CollabCode" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Gaurav598/FlashFlow-Distributed-Engine"><img src="assets/projects/card-flashflow.svg" width="100%" alt="FlashFlow" /></a></td>
-    <td><a href="https://github.com/Gaurav598/Flux"><img src="assets/projects/card-flux.svg" width="100%" alt="Flux" /></a></td>
-  </tr>
-</table>
+- **[NeuraSWE](https://github.com/Gaurav598/NeuraSWE)** — AI agent that turns GitHub issues into tested pull requests.
+- **[CollabCode](https://github.com/Gaurav598/CollabCode)** — real-time collaborative IDE with Yjs, WebRTC and AI diffs.
+- **[FlashFlow](https://github.com/Gaurav598/FlashFlow-Distributed-Engine)** — flash-sale engine doing 15k+ RPS with zero overselling.
+- **[Flux](https://github.com/Gaurav598/Flux)** — ride-hailing app with row-locked bidding and live tracking.
 
-<br />
+## Tech
 
-<img src="assets/projects/stack.svg" width="100%" alt="Tech stack" />
+Java · Python · TypeScript · Go · Spring Boot · FastAPI · Node.js · React · Next.js · PostgreSQL · MongoDB · Redis · Docker · Kubernetes · AWS
 
-<br />
+## Open source
 
-<h3 align="center">Open source</h3>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/diagrams/oss-telemetry-mobile.svg" />
-  <img src="assets/diagrams/oss-telemetry-desktop.svg" width="100%" alt="Open Source Engineering telemetry: 7 merged upstream PRs, 9 open proposed PRs, and 2 closed bug reports across 7 organizations as of 7 November 2026." />
-</picture>
+**7 merged · 9 open** across 7 organizations (checked 7 Nov 2026).
 
-> **7 merged upstream** &nbsp;·&nbsp; **9 open upstream** &nbsp;·&nbsp; **7 organizations** &nbsp;·&nbsp; **2 highlighted bug reports**<br />
-> _GitHub PR states checked **7 November 2026**. “Open” means proposed and under review — not merged._
-
-### Merged upstream
+### Merged
 
 | Pull Request | Ecosystem | Technical Summary |
 | :--- | :--- | :--- |
@@ -78,10 +60,4 @@
 
 </details>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gaurav598/Gaurav598/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gaurav598/Gaurav598/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Gaurav598/Gaurav598/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph" />
-</picture>
+![snake](https://raw.githubusercontent.com/Gaurav598/Gaurav598/output/github-contribution-grid-snake.svg)
