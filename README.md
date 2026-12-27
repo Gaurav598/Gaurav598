@@ -1,7 +1,9 @@
+<p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg" />
-  <img src="assets/hero/hero-desktop.svg" width="100%" alt="Gaurav Thakur — Engineering ideas into systems that work. Backend engineering, distributed systems, real-time applications, AI tooling, and open source with an animated distributed topology." />
+  <img src="assets/hero/hero-desktop.svg" width="70%" alt="Gaurav Thakur — Engineering ideas into systems that work. Backend engineering, distributed systems, real-time applications, AI tooling, and open source with an animated distributed topology." />
 </picture>
+</p>
 
 <p align="center">
   <a href="https://gaurav598.github.io/PortFolio/"><strong>Portfolio ↗</strong></a>
@@ -19,11 +21,7 @@
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
-<br />
-
-<img src="assets/decorations/section-rule.svg" width="100%" alt="" />
-
-## `02` · Open Source Engineering
+## `01` · Open Source Engineering
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/diagrams/oss-telemetry-mobile.svg" />
@@ -45,7 +43,10 @@
 | **[kubernetes/perf-tests #4182](https://github.com/kubernetes/perf-tests/pull/4182)** | Kubernetes | Fixed ClusterLoader2 pod startup status messages during rolling updates. |
 | **[kubernetes/website #57960](https://github.com/kubernetes/website/pull/57960)** | Kubernetes | Corrected kubelet `reservedSystemCPUs` precedence and incompatible cgroup settings documentation. |
 
-### Open Pull Requests — Proposed, Not Merged (`9`)
+<details>
+<summary><strong>Open Pull Requests (9) — proposed, not merged · click to expand</strong></summary>
+<br />
+
 
 | Pull Request | Ecosystem | Proposed Change |
 | :--- | :--- | :--- |
@@ -59,6 +60,8 @@
 | **[google/googletest #5125](https://github.com/google/googletest/pull/5125)** | GoogleTest | Proposes correct JSON output for quoted `RecordProperty` keys. |
 | **[redis/redis #15923](https://github.com/redis/redis/pull/15923)** | Redis | Proposes a bounded `redis-cli` cluster-join wait when cluster bus ports are unreachable. |
 
+</details>
+
 ### Highlighted Bug Reports (`2` · Closed)
 
 - **[supabase/supabase #51827](https://github.com/supabase/supabase/issues/51827)** — *Table Editor numeric filters round high-precision decimal values*: JavaScript `Number` conversion changes PostgreSQL `numeric`/`decimal` filter inputs (`closed`).
@@ -68,76 +71,44 @@
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
-## `03` · Featured Engineering Systems
+## `02` · Featured Engineering Systems
 
-Four systems built around distinct engineering problems — real-time collaboration, live mobility state, distributed inventory contention, and sandboxed AI code execution.
-
----
-
-### 01 · CollabCode — AI-Powered Real-Time Collaborative IDE
-
-<a href="https://github.com/Gaurav598/CollabCode">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/projects/codecollab-mobile.svg" />
-    <img src="assets/projects/codecollab-desktop.svg" width="100%" alt="CollabCode architecture: dual Monaco editors syncing via Yjs CRDT Node.js WebSocket service with WebRTC audio/video, STOMP chat, room RBAC, Spring Boot API, OAuth2/JWT, Redis rate limiting, and MongoDB." />
-  </picture>
-</a>
-
-- **Problem solved:** Keeping concurrent multi-file edits, audio/video, chat, room access control, durable recovery, and sandboxed code execution consistent in a shared developer environment.
-- **Architecture:** Multi-file collaborative editor syncing **Monaco** and **Yjs CRDT** documents over a **Node.js WebSocket** service, alongside **WebRTC** audio/video, **STOMP** chat, and **room RBAC** on a **Spring Boot** API and **Next.js** frontend with **MongoDB**. Sync is authenticated with **30-second single-use WebSocket tickets** and persisted as versioned **MongoDB Yjs snapshots**. Adds **Spotlight follow mode**, **Code History diff restore**, **AI inline diff preview**, **GitHub import/push**, and a hardened **7-language Docker execution service** with an interactive PTY terminal — secured with **OAuth2** + **JWT** and packaged with **Docker Compose**.
-- **Repository:** [github.com/Gaurav598/CollabCode ↗](https://github.com/Gaurav598/CollabCode)
-
----
-
-### 02 · Flux — Real-Time Ride Booking Platform
-
-<a href="https://github.com/Gaurav598/Flux">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/projects/flux-mobile.svg" />
-    <img src="assets/projects/flux-desktop.svg" width="100%" alt="Flux architecture: live geospatial dispatch radar with passenger requests, rider bidding, WebSocket state machine, PostgreSQL, and Redis." />
-  </picture>
-</a>
-
-- **Problem solved:** Coordinating live passenger ride requests, competing rider bids, map/location flows, and changing ride state across two separate mobile clients.
-- **Architecture:** Separate passenger and rider **React Native** apps plus a **React** admin dashboard on a **Spring Boot** backend (**80+ endpoints**) with **PostgreSQL `PESSIMISTIC_WRITE`** row-locked bid acceptance, a booking state machine, post-commit **STOMP** + **FCM** realtime, **85/15 ride-split wallets**, and System/Light/Dark themes.
-- **Scope note:** Flux is a **demo/test project**, and its current payment service uses free subscriptions.
-- **Repository:** [github.com/Gaurav598/Flux ↗](https://github.com/Gaurav598/Flux)
-
----
-
-### 03 · FlashFlow — Distributed Flash Sale & Inventory Reservation Engine
-
-<a href="https://github.com/Gaurav598/FlashFlow-Distributed-Engine">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/projects/flashflow-mobile.svg" />
-    <img src="assets/projects/flashflow-desktop.svg" width="100%" alt="FlashFlow architecture: four Node.js microservices behind an API Gateway with JWT verification, atomic Redis DECRBY/INCRBY inventory guard, MongoDB, Kubernetes NGINX ingress and HPAs, load-tested with k6." />
-  </picture>
-</a>
-
-- **Problem solved:** Rejecting over-subscribed requests cleanly when high-concurrency flash-sale bursts contend for limited stock.
-- **Architecture:** Dual-mode engine across **Node.js** microservices: a recoverable **sync reservation saga** and an async **Redis Lua + Streams fast path** with batched **MongoDB `bulkWrite`** — **`15,377 RPS`** (600k requests, `p95 24.4 ms`, `0%` errors, zero overselling) on a single workstation. Includes a FIFO **waiting room**, **circuit breakers**, **Jaeger/Prometheus/Grafana**, **Nginx** load balancing, **Kubernetes** HPAs, and **k6** + chaos drills.
-- **Repository:** [github.com/Gaurav598/FlashFlow-Distributed-Engine ↗](https://github.com/Gaurav598/FlashFlow-Distributed-Engine)
-
----
-
-### 04 · NeuraSWE — Autonomous AI Software-Engineering Agent
-
-<a href="https://github.com/Gaurav598/NeuraSWE">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/projects/neuraswe-mobile.svg" />
-    <img src="assets/projects/neuraswe-desktop.svg" width="100%" alt="NeuraSWE architecture: framework-free 10-tool ReAct agent with AST RAG search, multi-LLM failover, FastAPI, arq/Redis, Socket.IO, Docker sandbox testing, and PR creation after tests pass." />
-  </picture>
-</a>
-
-- **Problem solved:** Translating GitHub issues and Jira tickets into queued, observable, sandbox-verified code changes that only open pull requests after tests pass.
-- **Architecture:** Framework-free **ReAct** agent (**10 tools, no LangChain**) built on **FastAPI**, **arq/Redis**, **Socket.IO**, **PostgreSQL**, and a **React** streaming dashboard with **Docker** sandbox execution (plus local fallback). Features **RAG code search** (**Python `ast` chunking**, **ChromaDB**) and **LLM failover** across **Gemini, Groq, OpenRouter, and Ollama** with key rotation and `429` cooldown; **`100+ pytest` tests** run in CI.
-- **Repository:** [github.com/Gaurav598/NeuraSWE ↗](https://github.com/Gaurav598/NeuraSWE)
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h4>CollabCode</h4>
+      <sub><b>AI-Powered Real-Time Collaborative IDE</b></sub>
+      <p>Keeping concurrent multi-file edits, audio/video, chat, room access control, durable recovery, and sandboxed code execution consistent in a shared developer environment.</p>
+      <a href="https://github.com/Gaurav598/CollabCode">Repository ↗</a>
+    </td>
+    <td valign="top" width="50%">
+      <h4>Flux</h4>
+      <sub><b>Real-Time Ride Booking Platform</b></sub>
+      <p>Coordinating live passenger ride requests, competing rider bids, map/location flows, and changing ride state across two separate mobile clients.</p>
+      <a href="https://github.com/Gaurav598/Flux">Repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h4>FlashFlow</h4>
+      <sub><b>Distributed Flash Sale &amp; Inventory Reservation Engine</b></sub>
+      <p>Rejecting over-subscribed requests cleanly when high-concurrency flash-sale bursts contend for limited stock.</p>
+      <a href="https://github.com/Gaurav598/FlashFlow-Distributed-Engine">Repository ↗</a>
+    </td>
+    <td valign="top" width="50%">
+      <h4>NeuraSWE</h4>
+      <sub><b>Autonomous AI Software-Engineering Agent</b></sub>
+      <p>Translating GitHub issues and Jira tickets into queued, observable, sandbox-verified code changes that only open pull requests after tests pass.</p>
+      <a href="https://github.com/Gaurav598/NeuraSWE">Repository ↗</a>
+    </td>
+  </tr>
+</table>
 
 <br />
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
-## `04` · Engineering Toolkit
+## `03` · Engineering Toolkit
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/diagrams/toolkit-map-mobile.svg" />
@@ -163,7 +134,7 @@ Four systems built around distinct engineering problems — real-time collaborat
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
-## `05` · Activity, Practice & Credentials
+## `04` · Activity & Practice
 
 <a href="https://leetcode.com/u/Gaurav598/">
   <img src="assets/activity/practice-telemetry.svg" width="100%" alt="Competitive programming and DSA practice: LeetCode Knight badge with 1987 contest rating and 700+ problems solved, alongside 450+ Take U Forward problems practiced (sets may overlap)." />
@@ -196,10 +167,6 @@ Four systems built around distinct engineering problems — real-time collaborat
 </p>
 
 <br />
-
-<img src="assets/decorations/section-rule.svg" width="100%" alt="" />
-
-<img src="assets/hero/footer-banner.svg" width="100%" alt="Gaurav Thakur — Engineering ideas into systems that work." />
 
 <p align="center">
   <a href="https://gaurav598.github.io/PortFolio/"><strong>Portfolio ↗</strong></a>
