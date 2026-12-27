@@ -86,18 +86,18 @@ Four systems built around distinct engineering problems — real-time collaborat
 
 ---
 
-### 01 · CodeCollab — Real-Time Collaborative Development Environment
+### 01 · CollabCode — AI-Powered Real-Time Collaborative IDE
 
-<a href="https://github.com/Gaurav598/CodeCollab">
+<a href="https://github.com/Gaurav598/CollabCode">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/projects/codecollab-mobile.svg" />
-    <img src="assets/projects/codecollab-desktop.svg" width="100%" alt="CodeCollab architecture: dual Monaco editors syncing via Yjs CRDT Node.js WebSocket service with WebRTC audio/video, STOMP chat, room RBAC, Spring Boot API, OAuth2/JWT, Redis rate limiting, and MongoDB." />
+    <img src="assets/projects/codecollab-desktop.svg" width="100%" alt="CollabCode architecture: dual Monaco editors syncing via Yjs CRDT Node.js WebSocket service with WebRTC audio/video, STOMP chat, room RBAC, Spring Boot API, OAuth2/JWT, Redis rate limiting, and MongoDB." />
   </picture>
 </a>
 
-- **Problem solved:** Keeping concurrent multi-file code edits, audio/video communication, chat, room access control, and rate-limited code execution consistent in a shared developer environment.
-- **Architecture:** Multi-file collaborative editor syncing **Monaco** and **Yjs CRDT** documents over a **Node.js WebSocket** service, alongside **WebRTC** audio/video, **STOMP** chat, and **room RBAC** on a **Spring Boot** API and **Next.js** frontend with **MongoDB**. Secured with **Google/GitHub OAuth2** + **JWT**, with a code-execution API protected by **Redis rate limiting (`30 req/min` per user)** and packaged with **Docker Compose**.
-- **Repository:** [github.com/Gaurav598/CodeCollab ↗](https://github.com/Gaurav598/CodeCollab)
+- **Problem solved:** Keeping concurrent multi-file edits, audio/video, chat, room access control, durable recovery, and sandboxed code execution consistent in a shared developer environment.
+- **Architecture:** Multi-file collaborative editor syncing **Monaco** and **Yjs CRDT** documents over a **Node.js WebSocket** service, alongside **WebRTC** audio/video, **STOMP** chat, and **room RBAC** on a **Spring Boot** API and **Next.js** frontend with **MongoDB**. Sync is authenticated with **30-second single-use WebSocket tickets** and persisted as versioned **MongoDB Yjs snapshots**. Adds **Spotlight follow mode**, **Code History diff restore**, **AI inline diff preview**, **GitHub import/push**, and a hardened **7-language Docker execution service** with an interactive PTY terminal — secured with **OAuth2** + **JWT** and packaged with **Docker Compose**.
+- **Repository:** [github.com/Gaurav598/CollabCode ↗](https://github.com/Gaurav598/CollabCode)
 
 ---
 
@@ -111,7 +111,7 @@ Four systems built around distinct engineering problems — real-time collaborat
 </a>
 
 - **Problem solved:** Coordinating live passenger ride requests, competing rider bids, map/location flows, and changing ride state across two separate mobile clients.
-- **Architecture:** Two **React Native** applications communicating with a **Spring Boot** backend over **WebSockets**, backed by **PostgreSQL** and **Redis**.
+- **Architecture:** Separate passenger and rider **React Native** apps plus a **React** admin dashboard on a **Spring Boot** backend (**80+ endpoints**) with **PostgreSQL `PESSIMISTIC_WRITE`** row-locked bid acceptance, a booking state machine, post-commit **STOMP** + **FCM** realtime, **85/15 ride-split wallets**, and System/Light/Dark themes.
 - **Scope note:** Flux is a **demo/test project**, and its current payment service uses free subscriptions.
 - **Repository:** [github.com/Gaurav598/Flux ↗](https://github.com/Gaurav598/Flux)
 
@@ -127,7 +127,7 @@ Four systems built around distinct engineering problems — real-time collaborat
 </a>
 
 - **Problem solved:** Rejecting over-subscribed requests cleanly when high-concurrency flash-sale bursts contend for limited stock.
-- **Architecture:** Four **Node.js** microservices (**API Gateway**, **Auth**, **Order**, **Stock**) with gateway-level **JWT** verification, atomic **Redis `DECRBY`** reservation and **`INCRBY`** correction, and **MongoDB** persistence — deployed with **Docker** and **Kubernetes** (**NGINX ingress**, **HPAs**) and load-tested with **k6**.
+- **Architecture:** Dual-mode engine across **Node.js** microservices: a recoverable **sync reservation saga** and an async **Redis Lua + Streams fast path** with batched **MongoDB `bulkWrite`** — **`15,377 RPS`** (600k requests, `p95 24.4 ms`, `0%` errors, zero overselling) on a single workstation. Includes a FIFO **waiting room**, **circuit breakers**, **Jaeger/Prometheus/Grafana**, **Nginx** load balancing, **Kubernetes** HPAs, and **k6** + chaos drills.
 - **Repository:** [github.com/Gaurav598/FlashFlow-Distributed-Engine ↗](https://github.com/Gaurav598/FlashFlow-Distributed-Engine)
 
 ---
@@ -142,7 +142,7 @@ Four systems built around distinct engineering problems — real-time collaborat
 </a>
 
 - **Problem solved:** Translating GitHub issues and Jira tickets into queued, observable, sandbox-verified code changes that only open pull requests after tests pass.
-- **Architecture:** Framework-free **ReAct** agent (**10 tools, no LangChain**) built on **FastAPI**, **arq/Redis**, **Socket.IO**, **PostgreSQL**, and a **React** streaming dashboard with **Docker** sandbox execution (plus local fallback). Features **RAG code search** (**Python `ast` chunking**, **ChromaDB**) and **LLM failover** across **Gemini, Groq, OpenRouter, and Ollama** with key rotation and `429` cooldown; **`~77 pytest` tests** run in CI.
+- **Architecture:** Framework-free **ReAct** agent (**10 tools, no LangChain**) built on **FastAPI**, **arq/Redis**, **Socket.IO**, **PostgreSQL**, and a **React** streaming dashboard with **Docker** sandbox execution (plus local fallback). Features **RAG code search** (**Python `ast` chunking**, **ChromaDB**) and **LLM failover** across **Gemini, Groq, OpenRouter, and Ollama** with key rotation and `429` cooldown; **`100+ pytest` tests** run in CI.
 - **Repository:** [github.com/Gaurav598/NeuraSWE ↗](https://github.com/Gaurav598/NeuraSWE)
 
 <br />

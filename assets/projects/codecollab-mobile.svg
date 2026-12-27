@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="cc-m-title cc-m-desc">
-  <title id="cc-m-title">CodeCollab — Real-Time Developer Collaboration Platform</title>
-  <desc id="cc-m-desc">Mobile architecture view of CodeCollab showing dual editors syncing through Yjs CRDT into Spring Boot API and Redis/MongoDB.</desc>
+  <title id="cc-m-title">CollabCode — Real-Time Developer Collaboration Platform</title>
+  <desc id="cc-m-desc">Mobile architecture view of CollabCode showing dual editors syncing through Yjs CRDT into Spring Boot API and Redis/MongoDB.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#080E14"/>
@@ -20,7 +20,7 @@
   <rect x="0.75" y="0.75" width="718.5" height="398.5" rx="17.5" fill="none" stroke="#1E3344" stroke-width="1.5"/>
 
   <text x="34" y="44" fill="#5CECC4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2.2">01 // COLLABORATIVE WORKSPACE</text>
-  <text x="32" y="102" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1">CodeCollab</text>
+  <text x="32" y="102" fill="#F2F7FB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1">CollabCode</text>
   <text x="34" y="138" fill="#B2C7D6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="20">Multi-file coding workspace with Yjs CRDT sync.</text>
 
   <line x1="34" y1="162" x2="686" y2="162" stroke="#1C3142" stroke-width="1" stroke-dasharray="3 5"/>
