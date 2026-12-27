@@ -54,6 +54,7 @@
 
   <g class="motion">
     <circle r="3" fill="#5CECC4" opacity="0">
+      <animateMotion path="M0 174 Q150 166 300 174 T600 173 T900 175 T1200 170" dur="8.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;0.9;0.9;0" dur="8.5s" repeatCount="indefinite"/>
     </circle>
   </g>

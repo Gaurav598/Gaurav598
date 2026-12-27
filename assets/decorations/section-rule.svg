@@ -12,6 +12,7 @@
   <rect x="594" y="7" width="12" height="6" rx="3" fill="#0D1925" stroke="#5CECC4" stroke-opacity="0.7" stroke-width="1"/>
   <g class="motion">
     <circle cy="10" r="2.4" fill="#5CECC4" opacity="0">
+      <animate attributeName="cx" values="160;1040" dur="7.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.15;0.85;1" dur="7.5s" repeatCount="indefinite"/>
     </circle>
   </g>

@@ -145,15 +145,23 @@
     <!-- Animated Upstream Pulses -->
     <g class="motion">
       <circle r="3.4" fill="#5CECC4" opacity="0">
+        <animateMotion path="M598 144 C644 106, 650 64, 700 64" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" repeatCount="indefinite"/>
       </circle>
       <circle r="3.4" fill="#5CECC4" opacity="0">
+        <animateMotion path="M600 156 C644 156, 654 156, 700 156" dur="3.6s" begin="1.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="1.1s" repeatCount="indefinite"/>
       </circle>
       <circle r="3.2" fill="#5CECC4" opacity="0">
+        <animateMotion path="M598 176 C644 214, 650 256, 700 256" dur="4.6s" begin="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="4.6s" begin="2.1s" repeatCount="indefinite"/>
       </circle>
       <circle r="3" fill="#F5B971" opacity="0">
+        <animateMotion path="M578 120 C622 18, 690 18, 922 18 C932 18, 932 54, 942 54" dur="6.2s" begin="0.7s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.9;0.9;0" dur="6.2s" begin="0.7s" repeatCount="indefinite"/>
       </circle>
       <circle r="3" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M578 200 C622 302, 690 302, 922 302 C932 302, 932 262, 942 262" dur="6.8s" begin="1.8s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;0.9;0.9;0" dur="6.8s" begin="1.8s" repeatCount="indefinite"/>
       </circle>
     </g>

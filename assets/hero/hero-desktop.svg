@@ -129,6 +129,7 @@
     <!-- Concentric Orbital Instrumentation Rings -->
     <g transform="translate(935, 224)">
       <circle r="144" fill="none" stroke="#23384C" stroke-width="1" stroke-dasharray="4 7">
+        <animateTransform class="motion" attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/>
       </circle>
       <circle r="98" fill="none" stroke="#1E3447" stroke-width="1"/>
       <circle r="52" fill="none" stroke="#5CECC4" stroke-opacity="0.22" stroke-width="1.1"/>
@@ -204,12 +205,20 @@
     <!-- Animated Signal Packets -->
     <g class="motion">
       <circle r="3.8" fill="#5CECC4" opacity="0">
+        <animateMotion path="M748 184 Q840 202 935 224 Q1025 228 1114 234" dur="5.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="5.8s" repeatCount="indefinite"/>
       </circle>
       <circle r="3.4" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M748 184 Q822 126 878 112 Q968 94 1054 128 Q1112 168 1114 234" dur="8.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="8.4s" begin="1.2s" repeatCount="indefinite"/>
       </circle>
       <circle r="3.4" fill="#A78BFA" opacity="0">
+        <animateMotion path="M935 224 Q876 286 804 320" dur="4.6s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4.6s" begin="0.8s" repeatCount="indefinite"/>
       </circle>
       <circle r="3.4" fill="#5CECC4" opacity="0">
+        <animateMotion path="M1054 128 Q998 176 935 224 Q982 284 1032 332" dur="6.8s" begin="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="6.8s" begin="2.4s" repeatCount="indefinite"/>
       </circle>
     </g>
 

@@ -26,6 +26,7 @@
   <!-- Subtle Horizontal Bus Connector between Row 1 and Row 2 -->
   <line x1="60" y1="216" x2="1140" y2="216" stroke="#1B2E40" stroke-width="1.2" stroke-dasharray="4 5"/>
   <circle class="motion" cy="216" r="3" fill="#5CECC4" opacity="0">
+    <animate attributeName="cx" values="60;1140" dur="9s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0.85;0.85;0" dur="9s" repeatCount="indefinite"/>
   </circle>
 

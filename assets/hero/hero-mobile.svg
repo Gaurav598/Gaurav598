@@ -102,8 +102,12 @@
 
     <g class="motion">
       <circle r="4.5" fill="#5CECC4" opacity="0">
+        <animateMotion path="M88 504 Q190 456 286 476 Q360 492 436 476 Q532 456 632 504" dur="6.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="6.5s" repeatCount="indefinite"/>
       </circle>
       <circle r="4" fill="#5CC8FF" opacity="0">
+        <animateMotion path="M88 504 Q196 548 360 510 Q524 548 632 504" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>
       </circle>
     </g>
   </g>
