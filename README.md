@@ -19,18 +19,6 @@
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
-## `01` · Engineering Philosophy & Experience
-
-I am **Gaurav Kumar Thakur**, a B.Tech Computer Science and Engineering undergraduate at **Maharishi Markandeshwar (Deemed to be) University** (Expected May 2028), focused on **backend engineering**, **distributed systems**, **full-stack development**, **real-time applications**, **AI-powered developer tooling**, and **open-source engineering**.
-
-I build systems to understand what happens beneath the abstraction when real workloads arrive: how concurrent edits converge in a shared workspace, how shifting ride state stays synchronized across two mobile clients, how inventory behaves under contention, and how an AI coding agent interacts safely with repositories, tests, and execution sandboxes.
-
-### Experience — Software Engineer Intern · FamilyShell LLP (`May 2026 – Aug 2026`)
-
-- **Latency & Data Model Redesign:** Cut Family Tree load latency from **`4.7 s` to `~1 s` (`~79%`)** by redesigning the module from a single global shared graph into isolated per-tree workspaces with embedded adjacency lists (**FastAPI**, **MongoDB**, **Flutter**).
-- **Concurrency & Graph Integrity:** Prevented inconsistent family graphs using **MongoDB transactions** for bilateral relationship sync, **optimistic concurrency control** (versioned documents), and a validation engine for cycles, age gaps, and marriage rules.
-- **Caching & Real-Time Surfaces:** Built **three Redis cache layers**, owner/viewer **RBAC**, invitations, real-time sockets, and **Flutter** views in **BLoC**.
-
 <br />
 
 <img src="assets/decorations/section-rule.svg" width="100%" alt="" />
@@ -180,12 +168,6 @@ Four systems built around distinct engineering problems — real-time collaborat
 <a href="https://leetcode.com/u/Gaurav598/">
   <img src="assets/activity/practice-telemetry.svg" width="100%" alt="Competitive programming and DSA practice: LeetCode Knight badge with 1987 contest rating and 700+ problems solved, alongside 450+ Take U Forward problems practiced (sets may overlap)." />
 </a>
-
-### Cloud & AI Certifications
-
-- **Oracle Cloud Infrastructure Certified Architect Associate**
-- **Oracle OCI AI Foundations Associate** & **Agentic AI Foundations Associate**
-- **AWS Academy — Cloud Foundations**
 
 <br />
 
