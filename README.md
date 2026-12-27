@@ -168,32 +168,17 @@
   <sub>Generated daily via GitHub Actions · <a href="https://github.com/Gaurav598?tab=overview">View contribution history directly ↗</a> if the animation is unavailable.</sub>
 </p>
 
-<div align="center">
-  <a href="https://github.com/Gaurav598">
-    <img src="https://github-readme-stats.vercel.app/api?username=Gaurav598&amp;show_icons=true&amp;rank_icon=github&amp;bg_color=0d141d&amp;title_color=5cecc4&amp;icon_color=5cc8ff&amp;text_color=b7c5d0&amp;border_color=1e2e3e&amp;border_radius=12" height="168" alt="GitHub statistics card for Gaurav598 (optional external widget)" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Gaurav598?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav598&amp;layout=compact&amp;bg_color=0d141d&amp;title_color=5cecc4&amp;text_color=b7c5d0&amp;border_color=1e2e3e&amp;border_radius=12" height="168" alt="Repository language breakdown for Gaurav598 (optional external widget)" />
-  </a>
-</div>
 
 <p align="center">
-  <sub>Optional third-party telemetry cards — <a href="https://github.com/Gaurav598?tab=repositories">repositories</a> remain the source of truth if the external service is rate-limited or unavailable.</sub>
-</p>
-
-<br />
-
-<p align="center">
-  <a href="https://gaurav598.github.io/PortFolio/"><strong>Portfolio ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/gaurav-thakur-193619321/"><strong>LinkedIn ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Gaurav598"><strong>GitHub ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/Gaurav598/"><strong>LeetCode ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:gr598895@gmail.com"><strong>Email ↗</strong></a>
+  <a href="https://gaurav598.github.io/PortFolio/"><img src="https://cdn.simpleicons.org/react/61DAFB" width="22" height="22" align="absmiddle" alt="" /> <strong>Portfolio</strong></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/gaurav-thakur-193619321/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" height="22" align="absmiddle" alt="" /> <strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Gaurav598"><img src="https://cdn.simpleicons.org/github/8B949E" width="22" height="22" align="absmiddle" alt="" /> <strong>GitHub</strong></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Gaurav598/"><img src="https://cdn.simpleicons.org/leetcode" width="22" height="22" align="absmiddle" alt="" /> <strong>LeetCode</strong></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:gr598895@gmail.com"><img src="https://cdn.simpleicons.org/gmail" width="22" height="22" align="absmiddle" alt="" /> <strong>Email</strong></a>
 </p>
 
 <p align="center">
