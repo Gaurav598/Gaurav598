@@ -19,6 +19,8 @@
 
 <br />
 
+<img src="assets/decorations/section-rule.svg" width="100%" alt="" />
+
 ## `01` · Open Source Engineering
 
 <picture>
@@ -45,6 +47,7 @@
 <summary><strong>Open Pull Requests (9) — proposed, not merged · click to expand</strong></summary>
 <br />
 
+
 | Pull Request | Ecosystem | Proposed Change |
 | :--- | :--- | :--- |
 | **[kubernetes/kubernetes #141568](https://github.com/kubernetes/kubernetes/pull/141568)** | Kubernetes | Proposes durable, rate-limited retries for failed taint-eviction pod deletions. |
@@ -65,6 +68,8 @@
 - **[supabase/supabase #51836](https://github.com/supabase/supabase/issues/51836)** — *SQL Editor auto-limit turns `LIMIT ALL` and `LIMIT NULL` queries into invalid SQL*: Auto-limit appends duplicate `LIMIT` clauses to otherwise valid PostgreSQL queries (`closed`).
 
 <br />
+
+<img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
 ## `02` · Featured Engineering Systems
 
@@ -117,6 +122,8 @@
 
 <br />
 
+<img src="assets/decorations/section-rule.svg" width="100%" alt="" />
+
 ## `03` · Engineering Toolkit
 
 <picture>
@@ -140,6 +147,8 @@
 </details>
 
 <br />
+
+<img src="assets/decorations/section-rule.svg" width="100%" alt="" />
 
 ## `04` · Activity & Practice
 
