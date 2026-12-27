@@ -170,7 +170,7 @@
 
 
 <p align="center">
-  <a href="https://gaurav598.github.io/PortFolio/"><img src="https://cdn.simpleicons.org/react/61DAFB" width="22" height="22" align="absmiddle" alt="" /> <strong>Portfolio</strong></a>
+  <a href="https://gaurav598.github.io/PortFolio/"><img src="assets/icons/portfolio.svg" width="22" height="22" align="absmiddle" alt="" /> <strong>Portfolio</strong></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/gaurav-thakur-193619321/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" height="22" align="absmiddle" alt="" /> <strong>LinkedIn</strong></a>
   &nbsp;&nbsp;&nbsp;
