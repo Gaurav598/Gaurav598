@@ -76,12 +76,20 @@
 <table>
   <tr>
     <td valign="top" width="50%">
+      <picture>
+        <source media="(max-width: 600px)" srcset="assets/projects/codecollab-mobile.svg" />
+        <img src="assets/projects/codecollab-desktop.svg" width="100%" alt="CollabCode" />
+      </picture>
       <h4>CollabCode</h4>
       <sub><b>AI-Powered Real-Time Collaborative IDE</b></sub>
       <p>Keeping concurrent multi-file edits, audio/video, chat, room access control, durable recovery, and sandboxed code execution consistent in a shared developer environment.</p>
       <a href="https://github.com/Gaurav598/CollabCode">Repository ↗</a>
     </td>
     <td valign="top" width="50%">
+      <picture>
+        <source media="(max-width: 600px)" srcset="assets/projects/flux-mobile.svg" />
+        <img src="assets/projects/flux-desktop.svg" width="100%" alt="Flux" />
+      </picture>
       <h4>Flux</h4>
       <sub><b>Real-Time Ride Booking Platform</b></sub>
       <p>Coordinating live passenger ride requests, competing rider bids, map/location flows, and changing ride state across two separate mobile clients.</p>
@@ -90,12 +98,20 @@
   </tr>
   <tr>
     <td valign="top" width="50%">
+      <picture>
+        <source media="(max-width: 600px)" srcset="assets/projects/flashflow-mobile.svg" />
+        <img src="assets/projects/flashflow-desktop.svg" width="100%" alt="FlashFlow" />
+      </picture>
       <h4>FlashFlow</h4>
       <sub><b>Distributed Flash Sale &amp; Inventory Reservation Engine</b></sub>
       <p>Rejecting over-subscribed requests cleanly when high-concurrency flash-sale bursts contend for limited stock.</p>
       <a href="https://github.com/Gaurav598/FlashFlow-Distributed-Engine">Repository ↗</a>
     </td>
     <td valign="top" width="50%">
+      <picture>
+        <source media="(max-width: 600px)" srcset="assets/projects/neuraswe-mobile.svg" />
+        <img src="assets/projects/neuraswe-desktop.svg" width="100%" alt="NeuraSWE" />
+      </picture>
       <h4>NeuraSWE</h4>
       <sub><b>Autonomous AI Software-Engineering Agent</b></sub>
       <p>Translating GitHub issues and Jira tickets into queued, observable, sandbox-verified code changes that only open pull requests after tests pass.</p>
