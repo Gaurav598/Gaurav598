@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg" />
-    <img src="assets/hero/hero-desktop.svg" width="70%" alt="Gaurav Thakur — Engineering ideas into systems that work. Backend engineering, distributed systems, real-time applications, AI tooling, and open source with an animated distributed topology." />
+    <img src="assets/hero/hero-desktop.svg" width="70%" alt="Gaurav Thakur — Engineering ideas into systems that work. Backend engineering, distributed systems, real-time applications, AI tooling, and Open Source with an animated distributed topology." />
   </picture>
 </p>
 
